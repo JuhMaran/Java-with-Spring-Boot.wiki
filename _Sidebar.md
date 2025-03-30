@@ -7,7 +7,7 @@
 - [Guia de Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing)
 - [Spring Boot - Visão Geral](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Overview)
 - [Spring Boot - Initializr Demo](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Initializr-Demo)
-- [Spring Boot - Criando REST Controller]()
+- [Spring Boot - Criando REST Controller](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-%E2%80%90-Create-a-Rest-Controller)
 - [Projeto Srping]()
 - [O que é Maven?]()
 - [Estrutura de um projeto Maven]()
