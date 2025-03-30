@@ -7,7 +7,6 @@ Os **Spring Boot Starter Parent** oferecem uma configuração padrão do Maven, 
 ### Spring Boot Starters
 
 * **Facilitam a configuração**: eliminam a necessidade de adicionar dependências individualmente.
-
 * **Garantem compatibilidade**: agrupam versões compatíveis das dependências.
 
 * **Exemplo prático**:
@@ -18,9 +17,9 @@ Os **Spring Boot Starter Parent** oferecem uma configuração padrão do Maven, 
   dependências corretas.
 
 * **Existem mais de 30 starters**, incluindo:
-    * `spring-boot-starter-web` → Aplicações web (Spring MVC + REST).
-    * `spring-boot-starter-security` → Segurança.
-    * `spring-boot-starter-data-jpa` → JPA + Hibernate.
+    * `spring-boot-starter-web`: Aplicações web (Spring MVC + REST).
+    * `spring-boot-starter-security`: Segurança.
+    * `spring-boot-starter-data-jpa`: JPA + Hibernate.
 
 * **Como visualizar as dependências dentro de um Starter?**
     * No Eclipse: **Abrir `pom.xml` → Aba "Hierarquia de Dependência"**.
