@@ -6,7 +6,7 @@
 - [Roteiro do Projeto]()
 - [Guia de Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing)
 - [Spring Boot - Visão Geral](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Overview)
-- [Spring Boot - Initializr Demo]()
+- [Spring Boot - Initializr Demo](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Initializr-Demo)
 - [Spring Boot - Criando REST Controller]()
 - [Projeto Srping]()
 - [O que é Maven?]()
