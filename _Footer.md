@@ -22,7 +22,7 @@ Versão atual: **1.0.0**
 
 ## 🤝 Contribuições
 
-Contribuições são bem-vindas! Consulte o guia completo de contribuições em nossa [página de Contribuições](https://github.com/seu-usuario/seu-repositorio/blob/main/CONTRIBUTING.md).
+Contribuições são bem-vindas! Consulte o guia completo de contribuições em nossa [página de Contribuições](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing).
 
 ---
 
