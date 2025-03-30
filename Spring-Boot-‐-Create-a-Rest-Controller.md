@@ -1,7 +1,6 @@
-## Spring Boot - Create a Rest Controller
+## Spring Boot - Criando um Rest Controller
 
-Nete tópico, é demonstrado como criar um **REST Controller** simples no **Spring Boot**. O objetivo é resolver o
-problema da página de erro ao iniciar a aplicação, criando um **endpoint** que retorna a mensagem `“Hello World!”`.
+Nete tópico, é demonstrado como criar um **REST Controller** simples no **Spring Boot**. O objetivo é resolver o problema da página de erro ao iniciar a aplicação, criando um **endpoint** que retorna a mensagem `“Hello World!”`.
 
 ### O que é um REST Controller?
 
@@ -47,6 +46,4 @@ public class FunRestController {
 
 ### Conclusão
 
-Criar um **REST Controller** no Spring Boot é simples e rápido. Com poucas linhas de código, é possível configurar um
-endpoint funcional. Esse é apenas o começo, e nos próximos passos, será possível expandir a aplicação com novos
-endpoints, dados dinâmicos e integrações mais complexas.
+Criar um **REST Controller** no Spring Boot é simples e rápido. Com poucas linhas de código, é possível configurar um endpoint funcional. Esse é apenas o começo, e nos próximos passos, será possível expandir a aplicação com novos endpoints, dados dinâmicos e integrações mais complexas.
