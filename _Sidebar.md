@@ -1,6 +1,7 @@
 ## Navegação Rápida
 
 - [Página Inicial](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki)
+- [Referências](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Reference)
 - [Visão Geral do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Overview)
 - [Instalação e Configuração](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Installation-and-Configuration)
 - [Roteiro do Projeto]()
