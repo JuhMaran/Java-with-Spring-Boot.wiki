@@ -26,6 +26,6 @@ Contribuições são bem-vindas! Consulte o guia completo de contribuições em 
 
 ---
 
-Para mais informações detalhadas sobre a configuração, consulte nossa [documentação avançada](https://seu-usuario.github.io/seu-repositorio).
+Para mais informações detalhadas sobre a configuração, consulte nossa [documentação avançada](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki).
 
 *Documentação gerada e mantida pela comunidade de desenvolvedores do projeto.* 
