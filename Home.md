@@ -6,25 +6,24 @@ Este projeto é uma aplicação baseada no curso "[NEW] Spring Boot 3, Spring 6 
 
 - [Página Inicial](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki)
 - [Referências](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Reference)
+- [Visão Geral do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Overview)
+- [Instalação e Configuração](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Installation-and-Configuration)
 - [Roteiro do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Project-Roadmap)
 - [Guia de Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing)
 
-### 1. Spring Boot 3 Quick Start
+### Spring Boot 3 - Início rápido
 
-- 1.1 a 1.3 [Visão Geral do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Overview)
-- 1.4 [Instalação e Configuração](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Installation-and-Configuration)
-- 1.5 [Spring Boot - Visão Geral](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Overview)
-- 1.6 [Spring Boot - Initializr Demo](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Initializr-Demo)
-- 1.7 [Spring Boot - Criando REST Controller](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-%E2%80%90-Create-a-Rest-Controller)
-- 1.8 [Projeto Srping](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Projects)
-- 1.9 / 1.10 / 1.11 [Maven](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Maven)
-- 1.12 / 1.13 [Exploring Spring Boot Project File]()
-- 1.14 / 1.15 [Spring Boot Starters](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Starters)
-- 1.16 / 1.17 [Spring Boot DevTools](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Dev-Tools)
-- 1.18 ao 1.22 [Spring Boot Actuator - Acessando Endpoints](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Actuator)
-- 1.23 ao 1.26 [Run Spring Boot apps from the Command Line]()
-- 1.27 / 1.28 [Injecting Custom Application Properties]()
-- 1.29 / 1.30 [Configuring the Spring Boot Server]()
+- [Spring Boot - Visão Geral](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Overview)
+- [Spring Boot - Initializr Demo](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Initializr-Demo)
+- [Spring Boot - Criando REST Controller](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-%E2%80%90-Create-a-Rest-Controller)
+- [Maven](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Maven)
+- [Estrutura do Projeto Spring](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Exploring-Spring-Boot-Project-Files)
+- [Spring Boot Starters](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Starters)
+- [Spring Boot DevTools](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Dev-Tools)
+- [Spring Boot Actuator](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Actuator)
+- [Run Spring Boot apps from the Command Line](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Run-Spring-Boot-apps-from-the-Command-Line)
+- [Inject Custom Application Properties](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Inject-Custom-Application-Properties)
+- [Configuring the Spring Boot Server](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Configuring-the-Spring-Boot-Server)
 
 ---
 
