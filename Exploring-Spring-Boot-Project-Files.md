@@ -1,59 +1,76 @@
 ## Explorando os Arquivos do Projeto Spring Boot
 
-O curso apresenta a estrutura de um projeto Spring Boot gerado pelo **Spring Initializr**. Ele explica os diretórios e arquivos principais, incluindo sua função e importância dentro do projeto. Além disso, aborda conceitos como **Maven Wrapper**, **arquivo POM**, **propriedades da aplicação**, **recursos estáticos**, **motores de template** e **testes unitários**.
+O **Spring Boot** organiza seus projetos seguindo o padrão do **Maven**, o que facilita a estruturação do código-fonte, arquivos de configuração e testes. Além disso, utiliza o **Maven Wrapper (mvnw)** para rodar o projeto sem necessidade de instalação manual do Maven. O **pom.xml** gerencia as dependências do projeto e inclui os **Starters do Spring Boot **, que simplificam a compatibilidade entre bibliotecas.
 
-### Estrutura de Diretórios no Spring Boot
+O **arquivo application.properties** centraliza configurações do aplicativo, como porta do servidor e propriedades personalizadas. O Spring Boot também gerencia recursos estáticos e suporta motores de templates como **Thymeleaf** para renderização de páginas dinâmicas. Por fim, os testes unitários são organizados na pasta **src/test/java**, garantindo a qualidade da aplicação.
 
-- **`src/main/java`** → Código-fonte principal do aplicativo.
-- **`src/main/resources`** → Arquivos de configuração, incluindo o `application.properties`.
-- **`src/test/java`** → Arquivos para testes unitários.
-- O Spring Boot segue a estrutura padrão do **Maven**.
+### Estrutura do Projeto (Baseada no Maven)
 
-### Maven Wrapper (`mvnw` e `mvnw.cmd`)
+- **src/main/java** → Código-fonte Java do aplicativo.
+- **src/main/resources** → Arquivos de configuração (ex.: `application.properties`).
+- **src/test/java** → Código para testes unitários.
 
-- Permite executar projetos **Maven** sem precisar instalar o Maven localmente.
-- Baixa automaticamente a versão correta do Maven quando necessário.
-- `mvnw.cmd` (Windows) e `mvnw.sh` (Linux/Mac).
-- Se o Maven já estiver instalado, esses arquivos podem ser ignorados ou removidos.
+### Maven Wrapper (mvnw)
 
-### Arquivo POM (`pom.xml`)
+- Permite rodar o projeto sem instalar o Maven manualmente.
+- Se necessário, baixa automaticamente a versão correta do Maven.
+- **Comandos principais:**
+    - Windows: `mvnw clean compile test`
+    - Linux/Mac: `./mvnw clean compile test`
+- Se o Maven já estiver instalado, os arquivos `mvnw` podem ser ignorados.
 
-- Contém informações sobre o projeto (Group ID, Artifact ID, etc.).
-- Lista **dependências** do projeto, organizadas em **Spring Boot Starters** (coleções de dependências compatíveis).
-- Inclui o **Spring Boot Maven Plugin**, usado para empacotar e executar o aplicativo.
-- Comandos principais:
-    - **Empacotamento:** `mvn package`
-    - **Execução:** `mvn spring-boot:run`
+### Arquivo pom.xml (Gestão de Dependências)
 
-### Configuração do Aplicativo (`application.properties`)
+- Define configurações do projeto (**groupId, artifactId, version**).
+- Inclui **Starters do Spring Boot**, que agrupam dependências compatíveis (ex.: `spring-boot-starter-web`).
+- Garante que todas as bibliotecas tenham versões adequadas.
 
-- Arquivo principal para configurar o comportamento da aplicação.
-- Exemplo de configuração da porta:
-  ```properties
-  server.port=8585
-  ```  
-- Suporta **propriedades personalizadas**, que podem ser injetadas via `@Value`.
-  ```java
-  @Value("${treinador.nome}")
-  private String nome;
-  ```  
+### Spring Boot Maven Plugin
 
-### Recursos Estáticos
+- Facilita o empacotamento e execução do projeto.
+- **Comandos principais:**
+    - **Empacotar** → `mvn package` ou `./mvnw package`
+    - **Executar** → `mvn spring-boot:run` ou `./mvnw spring-boot:run`
 
-- Colocados no diretório **`/static`** (ex: HTML, CSS, JS, imagens, PDFs).
-- O Spring Boot os carrega automaticamente.
-- **Atenção:** O diretório **`src/main/webapp`** deve ser evitado se a aplicação for empacotada como **JAR**.
+### Código-fonte do Projeto
 
-### Motores de Template*
+- **MycoolappApplication.java** → Classe principal gerada pelo Spring Initializr.
+- **FunRestController.java** → Controlador REST simples criado anteriormente.
 
-- Spring Boot suporta **Thymeleaf, FreeMarker e Mustache** para renderização de páginas dinâmicas.
-- Os templates devem ser armazenados em **`/templates`**.
+### Propriedades da Aplicação (`application.properties`)
+
+- Arquivo central para configurações do Spring Boot.
+- Criado automaticamente pelo Spring Initializr, mas inicia vazio.
+- Permite configurar, por exemplo:
+    - Porta do servidor → `server.port=8585`
+    - Propriedades personalizadas → `treinador.nome=Mickey`
+
+### Conteúdo Estático
+
+- Arquivos estáticos devem ser colocados em **`src/main/resources/static`**.
+- Exemplo de recursos:
+    - **HTML, CSS, JavaScript, imagens, PDFs**.
+- **Atenção:** Não utilize `src/main/webapp` se o projeto for empacotado como **JAR**.
+
+### Templates (Motores de Modelos)
+
+- Spring Boot suporta motores de template como:
+    - **Thymeleaf** (mais utilizado no curso)
+    - **FreeMarker**
+    - **Mustache**
+- Os templates devem ser armazenados em **`src/main/resources/templates`**.
 
 ### Testes Unitários
 
-- O Spring Initializr cria um arquivo de teste básico (`Mycoolapplicationtest.java`).
-- Pode ser expandido com testes personalizados utilizando JUnit e Mockito.
+- Arquivos de testes ficam em **`src/test/java`**.
+- Criados automaticamente pelo Spring Initializr.
+- O arquivo **MycoolapplicationTest.java** contém um teste básico e pode ser expandido.
 
 ### Conclusão
 
-O vídeo apresenta um panorama da estrutura de um projeto Spring Boot, destacando a importância de cada diretório e arquivo. Ele também ensina boas práticas sobre configuração, gerenciamento de dependências e execução do projeto. Nos vídeos seguintes, o curso aprofunda cada um desses tópicos.
+- O **Spring Boot** segue a estrutura do Maven para organizar projetos de forma eficiente.
+- O **Maven Wrapper (mvnw)** facilita a execução sem instalação manual do Maven.
+- O **pom.xml** gerencia dependências e usa **Starters** para garantir compatibilidade.
+- O **arquivo `application.properties`** centraliza configurações.
+- O Spring Boot facilita a manipulação de **recursos estáticos e templates**.
+- Testes unitários são importantes e bem integrados ao projeto.
