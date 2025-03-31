@@ -4,7 +4,7 @@
 - [Referências](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Reference)
 - [Visão Geral do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Overview)
 - [Instalação e Configuração](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Installation-and-Configuration)
-- [Roteiro do Projeto]()
+- [Roteiro do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Project-Roadmap)
 - [Guia de Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing)
 - [Spring Boot - Visão Geral](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Overview)
 - [Spring Boot - Initializr Demo](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Initializr-Demo)
