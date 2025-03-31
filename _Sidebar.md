@@ -10,7 +10,7 @@
 - [Spring Boot - Initializr Demo](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Initializr-Demo)
 - [Spring Boot - Criando REST Controller](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-%E2%80%90-Create-a-Rest-Controller)
 - [Maven](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Maven)
-- [Spring Projects](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Projects)
+- [Estrutura do Projeto Spring]()
 - [Spring Boot Starters](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Starters)
 - [Spring Boot DevTools](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Dev-Tools)
 - [Spring Boot Actuator - Acessando Endpoints](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Actuator)
