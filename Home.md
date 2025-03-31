@@ -2,7 +2,7 @@
 
 Este projeto é uma aplicação baseada no curso "[NEW] Spring Boot 3, Spring 6 & Hibernate for Beginners" da Udemy. Aqui, você aprenderá a construir uma API REST completa utilizando as últimas versões do Spring Boot e Spring Framework.
 
-## Navegação
+## Navegação Rápida
 
 - [Página Inicial](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki)
 - [Referências](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Reference)
@@ -11,7 +11,7 @@ Este projeto é uma aplicação baseada no curso "[NEW] Spring Boot 3, Spring 6 
 - [Roteiro do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Project-Roadmap)
 - [Guia de Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing)
 
-### Spring Boot 3 - Início rápido
+### 1. Spring Boot 3 - Iniciando
 
 - [Spring Boot - Visão Geral](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Overview)
 - [Spring Boot - Initializr Demo](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Initializr-Demo)
@@ -24,6 +24,7 @@ Este projeto é uma aplicação baseada no curso "[NEW] Spring Boot 3, Spring 6 
 - [Run Spring Boot apps from the Command Line](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Run-Spring-Boot-apps-from-the-Command-Line)
 - [Inject Custom Application Properties](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Inject-Custom-Application-Properties)
 - [Configuring the Spring Boot Server](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Configuring-the-Spring-Boot-Server)
+- [Xxxxxx]()
 
 ---
 
@@ -66,6 +67,12 @@ Este projeto é uma aplicação baseada no curso "[NEW] Spring Boot 3, Spring 6 
 ---
 
 ### 10. AOP: Aspect-Oriented Programming
+
+---
+
+## Saiba mais
+
+- [Princípios HATEOAS](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/HATEOAS-Principles)
 
 ---
 
