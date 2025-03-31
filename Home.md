@@ -20,11 +20,12 @@ Este projeto é uma aplicação baseada no curso "[NEW] Spring Boot 3, Spring 6 
 - [Spring Boot DevTools](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Dev-Tools)
 - [Spring Boot Actuator - Acessando Endpoints](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Actuator)
 - [Spring Boot Actuator - Securing Endpoints]()
+
 ---
 
 ## Status Atual
 
 - O projeto está em andamento.
-- Atualmente, estamos desenvolvendo a API REST e a configuração de segurança.
+- Atualmente, estamos criando a documentação baseada no curso e em paralelo implementando as atividades práticas.
 
 Para mais detalhes sobre o andamento, acesse a página de [Status do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Project-Status).
