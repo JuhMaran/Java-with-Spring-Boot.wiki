@@ -1,6 +1,5 @@
-## SPRING BOOT INITIALIZR DEMO
 
-O vídeo demonstra como usar o **Spring Boot Initializr** para criar rapidamente um projeto Spring Boot. Ele também
+Durante o curso é demonstrado como usar o **Spring Boot Initializr** para criar rapidamente um projeto Spring Boot. Ele também
 explica brevemente o papel do **Maven** na gestão de dependências e apresenta o processo de configuração, importação e
 execução de um projeto Spring Boot.
 
