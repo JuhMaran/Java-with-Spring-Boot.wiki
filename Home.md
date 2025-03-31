@@ -1,9 +1,9 @@
 # Bem-vindo ao Projeto Spring Boot 3 e Spring 6
 
-## Visão Geral
 Este projeto é uma aplicação baseada no curso "[NEW] Spring Boot 3, Spring 6 & Hibernate for Beginners" da Udemy. Aqui, você aprenderá a construir uma API REST completa utilizando as últimas versões do Spring Boot e Spring Framework.
 
-### Navegação
+## Navegação
+
 - [Página Inicial](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki)
 - [Referências](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Reference)
 - [Visão Geral do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Overview)
@@ -20,8 +20,6 @@ Este projeto é uma aplicação baseada no curso "[NEW] Spring Boot 3, Spring 6 
 - [Spring Boot DevTools](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Dev-Tools)
 - [Spring Boot Actuator - Acessando Endpoints](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Actuator)
 - [Spring Boot Actuator - Securing Endpoints]()
-
----
 
 ## Status Atual
 
