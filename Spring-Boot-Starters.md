@@ -43,3 +43,17 @@ Os **Spring Boot Starter Parent** oferecem uma configuração padrão do Maven, 
     * Padrões Maven prontos para uso.
     * Compatibilidade automática entre dependências.
     * Facilidade na execução e manutenção da aplicação.
+
+---
+
+### Tabela com alguns Spring Boot Starters
+
+| Nome                            | Descrição                                                                                                          |
+|:--------------------------------|:-------------------------------------------------------------------------------------------------------------------|
+| `spring-boot-starter-web`       | Para desenvolvimento de aplicações Web e REST. Inclui Tomcat.                                                      |
+| `spring-boot-starter-security`  | Adiciona suporte ao Spring Security.                                                                               |
+| `spring-boot-starter-data-jpa`  | Suporte a banco de dados com JPA e Hibernate.                                                                      |
+| `spring-boot-starter-thymeleaf` | Integração com o Thymeleaf para templates HTML.                                                                    |
+| `spring-boot-starter-actuator`  | Fornece endpoints embutidos para monitoramento e gerenciamento da aplicação, incluindo saúde, métricas e sessões.  |
+| `spring-boot-starter-devtools`  | Proporciona reinícios rápidos da aplicação, LiveReload e configurações para um melhor ambiente de desenvolvimento. |
+| `spring-boot-starter-hateoas`   | Facilita a criação de APIs RESTful que seguem o princípio HATEOAS ao trabalhar com Spring/Spring MVC.              |
