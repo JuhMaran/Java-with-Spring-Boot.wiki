@@ -6,9 +6,9 @@ O **arquivo application.properties** centraliza configurações do aplicativo, c
 
 ### Estrutura do Projeto (Baseada no Maven)
 
-- **src/main/java** → Código-fonte Java do aplicativo.
-- **src/main/resources** → Arquivos de configuração (ex.: `application.properties`).
-- **src/test/java** → Código para testes unitários.
+- **src/main/java**: Código-fonte Java do aplicativo.
+- **src/main/resources**: Arquivos de configuração (ex.: `application.properties`).
+- **src/test/java**: Código para testes unitários.
 
 ### Maven Wrapper (mvnw)
 
@@ -29,21 +29,21 @@ O **arquivo application.properties** centraliza configurações do aplicativo, c
 
 - Facilita o empacotamento e execução do projeto.
 - **Comandos principais:**
-    - **Empacotar** → `mvn package` ou `./mvnw package`
-    - **Executar** → `mvn spring-boot:run` ou `./mvnw spring-boot:run`
+    - **Empacotar**: `mvn package` ou `./mvnw package`
+    - **Executar**: `mvn spring-boot:run` ou `./mvnw spring-boot:run`
 
 ### Código-fonte do Projeto
 
-- **MycoolappApplication.java** → Classe principal gerada pelo Spring Initializr.
-- **FunRestController.java** → Controlador REST simples criado anteriormente.
+- **MycoolappApplication.java**: Classe principal gerada pelo Spring Initializr.
+- **FunRestController.java**: Controlador REST simples criado anteriormente.
 
 ### Propriedades da Aplicação (`application.properties`)
 
 - Arquivo central para configurações do Spring Boot.
 - Criado automaticamente pelo Spring Initializr, mas inicia vazio.
 - Permite configurar, por exemplo:
-    - Porta do servidor → `server.port=8585`
-    - Propriedades personalizadas → `treinador.nome=Mickey`
+    - Porta do servidor: `server.port=8585`
+    - Propriedades personalizadas: `treinador.nome=Mickey`
 
 ### Conteúdo Estático
 
