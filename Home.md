@@ -8,7 +8,7 @@ Este projeto é uma aplicação baseada no curso "[NEW] Spring Boot 3, Spring 6 
 - [Referências](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Reference)
 - [Visão Geral do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Overview)
 - [Instalação e Configuração](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Installation-and-Configuration)
-- [Roteiro do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki)
+- [Roteiro do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Project-Roadmap)
 - [Guia de Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing)
 - [Spring Boot - Visão Geral](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Overview)
 - [Spring Boot - Initializr Demo](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Initializr-Demo)
@@ -27,4 +27,4 @@ Este projeto é uma aplicação baseada no curso "[NEW] Spring Boot 3, Spring 6 
 - O projeto está em andamento.
 - Atualmente, estamos desenvolvendo a API REST e a configuração de segurança.
 
-Para mais detalhes sobre o andamento, acesse a página de [Status do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki).
+Para mais detalhes sobre o andamento, acesse a página de [Status do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Project-Status).
