@@ -1,96 +1,78 @@
-# 🏡 Bem-vindo à Wiki do Projeto
+# Spring Boot 3, Spring 6 & Hibernate
 
-## 🚀 Spring Boot 3, Spring 6 & Hibernate for Beginners
+## Sobre o Repositório
 
-Este repositório contém o código-fonte das atividades realizadas no curso **"[[NEW] Spring Boot 3, Spring 6 & Hibernate for Beginners"](https://www.udemy.com/course/spring-hibernate-tutorial)**, disponível na plataforma Udemy.
+Este repositório contém o código-fonte das atividades realizadas no curso **"[NEW] Spring Boot 3, Spring 6 & Hibernate for Beginners"** da Udemy. O objetivo é documentar os aprendizados, compartilhar anotações e fornecer exemplos práticos de implementação com **Spring Boot 3, Spring Framework 6, Hibernate, Spring Security, Thymeleaf e outras tecnologias**.
 
-📌 **Objetivo:** Documentar o aprendizado e criar um material de referência para os principais conceitos abordados no curso.
+🔗 [Acesse o curso na Udemy](https://www.udemy.com/course/spring-hibernate-tutorial)
 
----
+## 📚 O que você encontrará aqui?
 
-## 📖 Resumo do Conteúdo
-
-Este curso abrange diversos aspectos do **Spring Boot 3 e Spring Framework 6**, incluindo:
-
-* **Spring Core** e Inversão de Controle (IoC)
-* **Spring Boot 3** e sua configuração Java-based (sem XML)
-* **Spring MVC** para criação de aplicações web
-* **Spring Security** para autenticação e autorização
-* **Hibernate & JPA** para integração com **MySQL**
-* **Desenvolvimento de REST APIs**
-* **Gerenciamento de dependências com Maven**
-
----
+- 📖 **Código-fonte** das atividades do curso
+- 📝 **Anotações e explicações** sobre os principais tópicos abordados
+- 🔗 **Links rápidos** para seções importantes
+- 💡 **Dicas e boas práticas** para o desenvolvimento com Spring Boot 3
 
 ## 🔗 Links Rápidos
 
-🛠️ **[Configuração do Ambiente]()**  
-📦 **[Conceitos Fundamentais]()**  
-⚙️ **[Spring Boot e Spring Core]()**  
-🗄️ **[Banco de Dados (JPA & Hibernate)]()**  
-🔐 **[Segurança com Spring Security]()**  
-📡 **[Criando APIs REST]()**  
-🛠️ **[Boas Práticas e Dicas]()**
+### Principais seções da Wiki
 
-### 📜 Documentação Oficial
+- [Introdução ao Projeto](./Introducao-ao-Projeto)
+- [Anotações do Curso](./Anotacoes-do-Curso)
+- [Configuração do Ambiente](./Configuracao-do-Ambiente)
+- [Exemplos de Código](./Exemplos-de-Codigo)
+- [Autenticação e Segurança](./Autenticacao-e-Seguranca)
 
-- [Repositório do Código-Fonte](https://github.com/JulianeMaran32/Java-with-Spring-Boot)
-- [Página do Curso na Udemy](https://www.udemy.com/course/spring-hibernate-tutorial)
-- [Spring Boot Reference Guide](https://docs.spring.io/spring-boot/docs/current/reference/html/)
-- [Spring Framework Documentation](https://docs.spring.io/spring-framework/docs/current/reference/html/)
-- [Hibernate ORM Documentation](https://hibernate.org/orm/documentation/)
-- [Spring](https://spring.io/)
-- [Spring Initializr](https://start.spring.io/)
+📂 **Repositório GitHub:** [Acesse aqui](https://github.com/JulianeMaran32/Java-with-Spring-Boot)
 
+## 🎯 Estrutura do Curso
 
----
+O curso aborda os seguintes tópicos:
 
-## 👨‍💻 Como Usar Este Repositório
-
-Para executar os exemplos e projetos do curso, siga estas instruções:
-
-### 1. Clonar o Repositório
-
-```sh
-git clone https://github.com/seu-usuario/seu-repositorio.git
-```
-
-### 2. Importar no IntelliJ / Eclipse
-
-Abra sua IDE favorita e importe o projeto como um **Maven Project**.
-
-### Configurar Banco de Dados
-
-Configure um banco MySQL local e ajuste as propriedades no `application.properties`:
-
-```properties
-spring.datasource.url=jdbc:mysql://localhost:3306/nome_do_banco
-spring.datasource.username=root
-spring.datasource.password=sua_senha
-spring.jpa.hibernate.ddl-auto=update
-```
-
-### Executar o Projeto
-
-```sh
-mvn spring-boot:run
-```
-
----
+1. **Spring Boot 3 Quick Start**
+2. **Spring Core**
+3. **Spring REST APIs**
+4. **Spring REST API CRUD**
+5. **Spring Boot e Spring Data JPA**
+6. **Hibernate/JPA CRUD**
+7. **REST API Security**
+8. **Spring Security**
+9. **Spring MVC**
+10. **Spring MVC CRUD**
+11. **Spring MVC Validation**
+12. **Spring Boot e Thymeleaf**
+13. **Spring Boot, Thymeleaf e Database CRUD**
+14. **Spring MVC Security**
+15. **JPA/Hibernate Advanced Mappings**
+16. **AOP: Aspect Oriented Programming**
+17. **Maven**
 
 ## 🤝 Como Contribuir
 
-Se quiser contribuir com melhorias, siga estas diretrizes:
+* **Fork** o repositório e crie sua própria branch
+* Faça suas alterações e abra um **Pull Request**
+* Relate bugs ou sugira melhorias na aba **Issues**
 
-1. **Fork** este repositório
-2. Crie um branch para suas alterações (`git checkout -b feature-minha-melhoria`)
-3. Commit suas mudanças (`git commit -m "Descrição da melhoria"`)
-4. Envie um Pull Request 🚀
+📌 Para mais detalhes, consulte a página [Como Contribuir](./Como-Contribuir).
 
----
+## 🚀 Como Usar o Projeto
 
-## 📢 Dúvidas ou Sugestões?
+1. Clone o repositório:
 
-Caso tenha dúvidas ou sugestões, abra uma **Issue** no repositório!
+    ```bash
+    git clone https://github.com/JulianeMaran32/Java-with-Spring-Boot
+    ```
 
-📌 **Mantenha o código limpo e bem documentado!** 💡
+2. Acesse o diretório:
+
+    ```bash
+    cd nome-do-repositorio
+    ```
+
+3. Execute o projeto:
+
+    ```bash
+    mvn spring-boot:run
+    ```
+
+* Para mais detalhes, acesse a página [Guia de Uso](./Guia-de-Uso).
