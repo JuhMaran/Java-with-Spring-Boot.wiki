@@ -20,10 +20,6 @@ Versão atual: **1.0.0**
 
 Última atualização: **30 de março de 2025**
 
-## 🤝 Contribuições
-
-Contribuições são bem-vindas! Consulte o guia completo de contribuições em nossa [página de Contribuições](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing).
-
 ---
 
 Para mais informações detalhadas sobre a configuração, consulte nossa [documentação avançada](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki).
