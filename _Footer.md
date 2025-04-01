@@ -25,4 +25,7 @@ Contribuições são bem-vindas! Se deseja sugerir melhorias ou corrigir erros, 
 
 Este projeto está licenciado sob a **[Apache License](https://github.com/JulianeMaran32/Java-with-Spring-Boot/blob/main/LICENSE)**.
 
-📅 Última atualização: *{{site.time | date: "%d/%m/%Y"}}*  
+
+Autor(a): [Juliane Maran](https://github.com/JulianeMaran32)
+
+📅 Última atualização: *01/04/2025*  
