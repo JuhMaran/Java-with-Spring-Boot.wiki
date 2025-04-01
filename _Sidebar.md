@@ -1,69 +1,36 @@
-## Navegação Rápida
+## 📌 Índice
 
-- [Página Inicial](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki)
-- [Referências](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Reference)
-- [Visão Geral do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Overview)
-- [Instalação e Configuração](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Installation-and-Configuration)
-- [Roteiro do Projeto](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Project-Roadmap)
-- [Guia de Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing)
+### 🌱 Introdução
 
-### Spring Boot 3 - Iniciando
+- [Spring Boot 3 Quick Start](Spring-Boot-3-Quick-Start)
+- [Spring Core](Spring-Core)
 
-- [Spring Boot - Visão Geral](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Overview)
-- [Spring Boot - Initializr Demo](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Initializr-Demo)
-- [Spring Boot - Criando REST Controller](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-%E2%80%90-Create-a-Rest-Controller)
-- [Projetos Spring](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Project-Spring)
-- [Maven](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Maven)
-- [Estrutura do Projeto Spring](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Exploring-Spring-Boot-Project-Files)
-- [Spring Boot Starters](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Starters)
-- [Spring Boot DevTools](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Dev-Tools)
-- [Spring Boot Actuator](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Spring-Boot-Actuator)
-- [Run Spring Boot apps from the Command Line](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Run-Spring-Boot-apps-from-the-Command-Line)
-- [Inject Custom Application Properties](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Inject-Custom-Application-Properties)
-- [Configuring the Spring Boot Server](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Configuring-the-Spring-Boot-Server)
-- [Xxxxxx]()
+### 🚀 Desenvolvimento de APIs REST
 
-### 2. Spring Core
+- [Spring REST APIs](Spring-REST-APIs)
+- [Spring REST API CRUD](Spring-REST-API-CRUD)
 
-- 2.31 [What is Inversion of Control?]()
-- 2.32 e 2.33 [Defining Dependency Injection - Overview - Part 1 and Part 2]()
-- 2.34 e 2.35 [Constructor Injection - Coding - Part 1 and Part 2]()
-- 2.36 [IDE Warning - No Usages]()
-- 2.37 [Constructor Injection - Behind the Scenes]()
+### 📦 Persistência de Dados
 
-### 3. Hibernate / JPA CRUD
+- [Spring Boot and Spring Data JPA](Spring-Boot-and-Spring-Data-JPA)
+- [Hibernate/JPA CRUD](Hibernate-JPA-CRUD)
+- [JPA/Hibernate Advanced Mappings](JPA-Hibernate-Advanced-Mappings)
 
-- [Xxxxxx]()
+### 🔐 Segurança
 
-### 4. REST CRUD APIs
+- [REST API Security](REST-API-Security)
+- [Spring Security](Spring-Security)
+- [Spring MVC Security](Spring-MVC-Security)
 
-- [Xxxxxx]()
+### 🎨 Desenvolvimento Web
 
-### 5. REST API Security
+- [Spring MVC](Spring-MVC)
+- [Spring MVC CRUD](Spring-MVC-CRUD)
+- [Spring MVC Validation](Spring-MVC-Validation)
+- [Spring Boot and Thymeleaf](Spring-Boot-and-Thymeleaf)
+- [Spring Boot, Thymeleaf and Database CRUD](Spring-Boot-Thymeleaf-Database-CRUD)
 
-- [Xxxxxx]()
+### ⚡ Outros Conceitos
 
-### 6. Spring MVC
-
-- [Xxxxxx]()
-
-### 7. Spring MVC CRUD
-
-- [Xxxxxx]()
-
-### 8. Spring MVC Security
-
-- [Xxxxxx]()
-
-### 9. JPA / Hibernate Advanced Mappings
-
-- [Xxxxxx]()
-
-### 10. AOP: Aspect-Oriented Programming
-
-- [Xxxxxx]()
-
-## Saiba mais
-
-- [Princípios HATEOAS](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/HATEOAS-Principles)
-- [Xxxxxx]()
+- [AOP: Aspect Oriented Programming](AOP-Aspect-Oriented-Programming)
+- [Maven](Maven)
