@@ -16,14 +16,12 @@ Este projeto foi inspirado pelo curso **"[NEW] Spring Boot 3, Spring 6 & Hiberna
 
 ## 🔖 Versão
 
-Versão atual: **1.0.0**
+Versão atual: **1.0.1**
 
 ## 🔄 Última Atualização
 
-Última atualização: **30 de março de 2025**
+Última atualização: **31 de março de 2025**
 
 ---
-
-Para mais informações detalhadas sobre a configuração, consulte nossa [documentação avançada](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki).
 
 *Documentação gerada e mantida pela comunidade de desenvolvedores do projeto.* 
