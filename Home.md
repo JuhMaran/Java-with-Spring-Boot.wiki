@@ -32,7 +32,7 @@ Este curso ensina o desenvolvimento de aplicações com **Spring Boot 3, Spring 
 
 ## 🙋‍♂️ Contribuindo
 
-Caso tenha sugestões ou queira contribuir, fique à vontade para abrir uma **issue** ou um **pull request** no repositório.
+Contribuições são bem-vindas! Consulte o guia completo de contribuições em nossa [página de Contribuições](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing).
 
 📌 **Mantenha o código limpo e bem documentado!** 🚀
 
