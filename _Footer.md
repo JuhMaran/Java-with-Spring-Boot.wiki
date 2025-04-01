@@ -1,34 +1,28 @@
----
+🔙 [Voltar ao Início](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki)
+
 ## 📌 Sobre esta Wiki  
-Esta Wiki faz parte do repositório **[MeuRepositório](https://github.com/seu-usuario/meu-repositorio)** e tem como objetivo documentar os principais conceitos e práticas abordadas no curso *Spring Boot 3, Spring 6 & Hibernate for Beginners*.
+
+Esta Wiki faz parte do repositório **[Java with Spring Boot](https://github.com/JulianeMaran32/Java-with-Spring-Boot)** e tem como objetivo documentar os principais conceitos e práticas abordadas no curso *Spring Boot 3, Spring 6 & Hibernate for Beginners*.
 
 Se você encontrar algum erro ou desejar contribuir, confira as orientações abaixo.
-
----
 
 ## 🔗 Links Úteis
 
 - 📖 [Documentação Oficial do Spring](https://spring.io/docs)
-- 🐙 [Repositório no GitHub](https://github.com/seu-usuario/meu-repositorio)
-- 🚀 [Guia de Contribuição](https://github.com/seu-usuario/meu-repositorio/blob/main/CONTRIBUTING.md)
-- ❓ [Abrir uma Issue](https://github.com/seu-usuario/meu-repositorio/issues)
-
----
+- 🐙 [Repositório no GitHub](https://github.com/JulianeMaran32/Java-with-Spring-Boot)
+- 🚀 [Guia de Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot)
+- ❓ [Abrir uma Issue](https://github.com/JulianeMaran32/Java-with-Spring-Boot/issues)
 
 ## 🤝 Contribuições
 
 Contribuições são bem-vindas! Se deseja sugerir melhorias ou corrigir erros, siga os passos:
 
-1. **Verifique** se sua sugestão já não está em
-   uma [Issue aberta](https://github.com/seu-usuario/meu-repositorio/issues).
+1. **Verifique** se sua sugestão já não está em uma [Issue aberta](https://github.com/JulianeMaran32/Java-with-Spring-Boot/issues).
 2. **Crie um Fork** do repositório e faça as alterações.
 3. **Envie um Pull Request** explicando suas mudanças.
 
----
-
 ## ⚖️ Licença
 
-Este projeto está licenciado sob a *
-*[Apache License](https://github.com/JulianeMaran32/Java-with-Spring-Boot/blob/main/LICENSE)**.
+Este projeto está licenciado sob a **[Apache License](https://github.com/JulianeMaran32/Java-with-Spring-Boot/blob/main/LICENSE)**.
 
 📅 Última atualização: *{{site.time | date: "%d/%m/%Y"}}*  
