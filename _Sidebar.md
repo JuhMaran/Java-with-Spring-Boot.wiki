@@ -16,13 +16,46 @@
 * [07 Spring Boot Starters & Parent](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/07%E2%80%90Spring-Boot-Starters-&-Parent)
 * [08 Spring Boot DevTools](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/08%E2%80%90Spring-Boot-DevTools)
 * [09 Spring Boot Actuator](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/09%E2%80%90Spring-Boot-Actuator)
-* [10 Run Spring Boot apps from the Command Line](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/10%E2%80%90Run-Spring-Boot-apps-from-the-Command-Line)
-* [11 Injecting Custom Application Properties](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/11%E2%80%90Injecting-Custom-Application-Properties)
-* [12 Configuring the Spring Boot Server](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/12%E2%80%90Configuring-the-Spring-Boot-Server)
+* [10 Spring Boot Actuator - Securing Endpoints](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/10%E2%80%90Spring-Boot-Actuator-%E2%80%90-Securing-Endpoints)
+* [11 Run Spring Boot apps from the Command Line](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/11%E2%80%90Run-Spring-Boot-apps-from-the-Command-Line)
+* [12 Injecting Custom Application Properties](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/12%E2%80%90Injecting-Custom-Application-Properties)
+* [13 Configuring the Spring Boot Server](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/13%E2%80%90Configuring-the-Spring-Boot-Server)
+
+### Spring Core
+
+* [Inversion of Control]()
+* [Defining Dependency Injection]()
+* [Constructor Injection]()
+* [Componnet Scanning]()
+* [Setter Injection]()
+* [Qualifiers]()
+
+### Hibernate / JPA CRUD
+
+* [Xxxxx]()
+* [Xxxxx]()
+
+### REST CRUD APIs
+
+* [Xxxxx]()
+* [Xxxxx]()
+
+### Spring MVC
+
+* [Xxxxx]()
+* [Xxxxx]()
+### Spring MVC CRUD
+
+### Spring MVC Security
+
+### JPA / Hibernate Advanced Mappings
+
+### AOP: Aspect-Oriented Programming
 
 ### Outros
 
 * [Princípios HATEOAS](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/HATEOAS-Principles)
+
 
 
 
