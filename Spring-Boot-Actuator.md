@@ -79,4 +79,26 @@ Agora vamos testar os endpoints do Actuator na prática.
 
 1. Agora acesse `http://localhost:8080/actuator/info`. Inicialmente, ele estará vazio, mas podemos configurá-lo conforme o passo anterior.
 
+---
 
+### 20. Spring Boot Actuator - Acessando os Endpoints (Parte 2)
+
+**Passo 3: Melhorando a Visualização do JSON**
+
+Se estiver usando o **Google Chrome**, instale uma extensão como **JSON Formatter** para visualizar o JSON formatado corretamente. No **Firefox**, a opção de visualização formatada já vem ativada por padrão.
+
+**Passo 4: Explorando outros Endpoints**
+
+Agora que já configuramos e testamos `/health` e `/info`, podemos testar outros endpoints como:
+
+- `http://localhost:8080/actuator/beans` → Lista todos os Beans gerenciados pelo Spring.
+- `http://localhost:8080/actuator/threaddump` → Exibe um dump das threads em execução.
+- `http://localhost:8080/actuator/mappings` → Mostra todos os endpoints disponíveis na aplicação.
+
+**Passo 5: Segurança nos Endpoints**
+
+Por padrão, os endpoints do Actuator podem ser acessados livremente. No entanto, em ambientes de produção, é recomendado restringir o acesso com autenticação. Nos próximos tópicos, veremos como proteger os endpoints com **Spring Security**.
+
+---
+
+Agora que conhecemos o **Spring Boot Actuator**, podemos usá-lo para monitorar nossa aplicação de forma simples e eficaz! 🚀
