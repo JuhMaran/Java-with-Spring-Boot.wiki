@@ -1,8 +1,8 @@
-### 18. Spring Boot Actuator - Visão Geral
+## 18. Spring Boot Actuator - Visão Geral
 
 O **Spring Boot Actuator** é uma ferramenta que permite monitorar e gerenciar uma aplicação Spring Boot. Ele fornece vários endpoints que ajudam a verificar o estado da aplicação, métricas e informações úteis sem precisar escrever código adicional.
 
-**Como ativar o Spring Boot Actuator?**
+### **Como ativar o Spring Boot Actuator?**
 
 Para usar o Actuator, basta adicionar a seguinte dependência no seu arquivo **pom.xml**:
 
@@ -15,7 +15,7 @@ Para usar o Actuator, basta adicionar a seguinte dependência no seu arquivo **p
 
 Após adicionar essa dependência, alguns endpoints estarão automaticamente disponíveis. Todos os endpoints do Actuator são acessados pelo caminho `/actuator`.
 
-**Principais Endpoints**
+### **Principais Endpoints**
 
 1. **/actuator/health** → Verifica se a aplicação está rodando corretamente (UP ou DOWN).
 2. **/actuator/info** → Exibe informações personalizadas da aplicação.
@@ -24,7 +24,7 @@ Após adicionar essa dependência, alguns endpoints estarão automaticamente dis
 5. **/actuator/threaddump** → Exibe informações sobre as threads ativas.
 6. **/actuator/auditevents** → Mostra eventos de auditoria registrados pela aplicação.
 
-**Personalizando os Endpoints**
+### **Personalizando os Endpoints**
 
 Por padrão, apenas o `/actuator/health` é exposto. Para ativar outros endpoints, é necessário configurá-los no arquivo `application.properties` ou `application.yml`.
 
@@ -40,7 +40,7 @@ Se quiser expor todos os endpoints disponíveis, use o curinga `*`:
 management.endpoints.web.exposure.include=*
 ```
 
-**Personalizando o Endpoint `/info`**
+### **Personalizando o Endpoint `/info`**
 
 Por padrão, o endpoint `/actuator/info` não retorna nada. Podemos adicionar informações personalizadas no `application.properties`:
 
@@ -54,18 +54,18 @@ Depois de configurar, acessar `/actuator/info` retornará um JSON com essas info
 
 ---
 
-### 19. Spring Boot Actuator - Acessando os Endpoints (Parte 1)
+## 19. Spring Boot Actuator - Acessando os Endpoints (Parte 1)
 
 Agora vamos testar os endpoints do Actuator na prática.
 
-**Passo 1: Criar um novo projeto**
+### **Passo 1: Criar um novo projeto**
 
 1. No IntelliJ IDEA (ou outra IDE), crie um novo projeto baseado no **Spring Boot**.
 2. Copie a estrutura de um projeto existente e renomeie a pasta para `03-actuator-demo`.
 3. Abra esse novo projeto na IDE.
 4. Edite o arquivo `pom.xml` e adicione a dependência do Actuator, como mostrado anteriormente.
 
-**Passo 2: Rodar a aplicação**
+### **Passo 2: Rodar a aplicação**
 
 1. Execute a aplicação Spring Boot.
 2. No console, observe a saída de log indicando quais endpoints estão disponíveis.
@@ -81,13 +81,13 @@ Agora vamos testar os endpoints do Actuator na prática.
 
 ---
 
-### 20. Spring Boot Actuator - Acessando os Endpoints (Parte 2)
+## 20. Spring Boot Actuator - Acessando os Endpoints (Parte 2)
 
-**Passo 3: Melhorando a Visualização do JSON**
+### **Passo 3: Melhorando a Visualização do JSON**
 
 Se estiver usando o **Google Chrome**, instale uma extensão como **JSON Formatter** para visualizar o JSON formatado corretamente. No **Firefox**, a opção de visualização formatada já vem ativada por padrão.
 
-**Passo 4: Explorando outros Endpoints**
+### **Passo 4: Explorando outros Endpoints**
 
 Agora que já configuramos e testamos `/health` e `/info`, podemos testar outros endpoints como:
 
@@ -95,7 +95,7 @@ Agora que já configuramos e testamos `/health` e `/info`, podemos testar outros
 - `http://localhost:8080/actuator/threaddump` → Exibe um dump das threads em execução.
 - `http://localhost:8080/actuator/mappings` → Mostra todos os endpoints disponíveis na aplicação.
 
-**Passo 5: Segurança nos Endpoints**
+### **Passo 5: Segurança nos Endpoints**
 
 Por padrão, os endpoints do Actuator podem ser acessados livremente. No entanto, em ambientes de produção, é recomendado restringir o acesso com autenticação. Nos próximos tópicos, veremos como proteger os endpoints com **Spring Security**.
 
