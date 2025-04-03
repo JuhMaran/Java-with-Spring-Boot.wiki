@@ -95,19 +95,4 @@ Agora que já configuramos e testamos `/health` e `/info`, podemos testar outros
 
 Por padrão, os endpoints do Actuator podem ser acessados livremente. No entanto, em ambientes de produção, é recomendado restringir o acesso com autenticação. Nos próximos tópicos, veremos como proteger os endpoints com **Spring Security**.
 
-## 22. Spring Boot Actuator - Securing Endpoints - Coding
-
-Xxxxxxxxxxxxxxxxxxxxxx  
-Xxxxxxxxxxxxxxxxxxxxxx  
-Xxxxxxxxxxxxxxxxxxxxxx  
-Xxxxxxxxxxxxxxxxxxxxxx  
-Xxxxxxxxxxxxxxxxxxxxxx  
-Xxxxxxxxxxxxxxxxxxxxxx  
-Xxxxxxxxxxxxxxxxxxxxxx  
-Xxxxxxxxxxxxxxxxxxxxxx  
-Xxxxxxxxxxxxxxxxxxxxxx  
-Xxxxxxxxxxxxxxxxxxxxxx  
-
----
-
 Agora que conhecemos o **Spring Boot Actuator**, podemos usá-lo para monitorar nossa aplicação de forma simples e eficaz! 🚀
