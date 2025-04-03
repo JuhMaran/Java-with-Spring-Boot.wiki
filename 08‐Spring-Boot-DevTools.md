@@ -1,10 +1,10 @@
-### 16. Spring Boot Dev Tools - Visão Geral
+## 16. Spring Boot Dev Tools - Visão Geral
 
 **Problema:** Ao desenvolver uma aplicação Spring Boot, sempre que você altera o código-fonte, precisa reiniciar manualmente a aplicação para ver as mudanças. Isso torna o processo de desenvolvimento mais lento e cansativo.
 
 **Solução:** O Spring Boot DevTools facilita isso, reiniciando automaticamente a aplicação sempre que detecta mudanças no código.
 
-**Como usar:**
+### **Como usar:**
 
 1. Adicione a dependência do DevTools ao arquivo `pom.xml` (caso esteja usando Maven):
     
@@ -21,9 +21,7 @@
     - Depois, em **Preferences** → **Advanced Settings**, marque a opção **Allow auto-make to start even if developed application is running**.
 3. Agora, quando você fizer qualquer alteração no código, a aplicação será reiniciada automaticamente, sem precisar fazer isso manualmente.
 
----
-
-### 17. Spring Boot Dev Tools - Implementação
+## 17. Spring Boot Dev Tools - Implementação
 
 1. **Organizando o projeto:**
     - Crie uma nova pasta chamada `01-spring-boot-overview` para armazenar os projetos.
@@ -65,8 +63,6 @@ public String getDailyFortune() {
 - Salve o arquivo e veja se a aplicação recarrega automaticamente.
 - Acesse `http://localhost:8080/fortune` para testar o novo endpoint.
 
----
-
-### Conclusão
+## Conclusão
 
 O Spring Boot DevTools é uma ferramenta essencial para melhorar a produtividade no desenvolvimento de aplicações Spring Boot. Com ele, as mudanças no código são aplicadas automaticamente sem precisar reiniciar a aplicação manualmente. Essa funcionalidade economiza tempo e torna o processo de desenvolvimento muito mais eficiente. 🚀
