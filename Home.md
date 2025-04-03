@@ -53,7 +53,7 @@ O curso aborda os seguintes tópicos:
 * Faça suas alterações e abra um **Pull Request**
 * Relate bugs ou sugira melhorias na aba **Issues**
 
-📌 Para mais detalhes, consulte a página [Como Contribuir](./Como-Contribuir).
+📌 Para mais detalhes, consulte a página [Como Contribuir](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing).
 
 ## 🚀 Como Usar o Projeto
 
@@ -66,10 +66,11 @@ O curso aborda os seguintes tópicos:
 2. Acesse o diretório:
 
     ```bash
-    cd nome-do-repositorio
+    cd Java-with-Spring-Boot
     ```
 
-3. Execute o projeto:
+3. Escolha o projeto que deseja executar
+4. Execute o projeto:
 
     ```bash
     mvn spring-boot:run
