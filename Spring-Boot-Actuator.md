@@ -51,3 +51,32 @@ info.app.version=1.0.0
 ```
 
 Depois de configurar, acessar `/actuator/info` retornará um JSON com essas informações.
+
+---
+
+### 19. Spring Boot Actuator - Acessando os Endpoints (Parte 1)
+
+Agora vamos testar os endpoints do Actuator na prática.
+
+**Passo 1: Criar um novo projeto**
+
+1. No IntelliJ IDEA (ou outra IDE), crie um novo projeto baseado no **Spring Boot**.
+2. Copie a estrutura de um projeto existente e renomeie a pasta para `03-actuator-demo`.
+3. Abra esse novo projeto na IDE.
+4. Edite o arquivo `pom.xml` e adicione a dependência do Actuator, como mostrado anteriormente.
+
+**Passo 2: Rodar a aplicação**
+
+1. Execute a aplicação Spring Boot.
+2. No console, observe a saída de log indicando quais endpoints estão disponíveis.
+3. Abra um navegador e acesse `http://localhost:8080/actuator/health`. Se estiver tudo certo, a resposta será:
+
+```json
+{
+    "status": "UP"
+}
+```
+
+1. Agora acesse `http://localhost:8080/actuator/info`. Inicialmente, ele estará vazio, mas podemos configurá-lo conforme o passo anterior.
+
+
