@@ -101,4 +101,8 @@ Por padrão, os endpoints do Actuator podem ser acessados livremente. No entanto
 
 ---
 
+## 22. Spring Boot Actuator - Securing Endpoints - Coding
+
+---
+
 Agora que conhecemos o **Spring Boot Actuator**, podemos usá-lo para monitorar nossa aplicação de forma simples e eficaz! 🚀
