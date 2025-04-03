@@ -1,7 +1,7 @@
 ## 📌 Índice
 
 * [Home](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki)
-* [Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing)
+* [Guia de Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing)
 * [Referências](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Reference)
 
 ### Spring Boot 3 - Quick Start
