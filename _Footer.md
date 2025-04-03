@@ -28,7 +28,7 @@ Este projeto está licenciado sob a **[Apache License](https://github.com/Julian
 ## 📞 Contato
 
 - **Email:** [Juliane Maran](mailto:julianemaran@gmail.com)
-- **LInkedIn:** [Juliane Maran](www.linkedin.com/in/juliane-maran)
+- **LinkedIn:** [Juliane Maran](www.linkedin.com/in/juliane-maran)
 - **GitHub Repo:** [Java-with-Spring-Boot](https://github.com/JulianeMaran32/Java-with-Spring-Boot)
 
 ## 💡 Créditos
