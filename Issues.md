@@ -1,4 +1,4 @@
-# 📝 Como Abrir uma Issue no GitHub
+# 📝 Abrir uma Issue
 
 As *issues* no GitHub são usadas para relatar problemas, sugerir melhorias ou discutir aspectos do projeto. Este guia
 explica como criar uma issue corretamente.
