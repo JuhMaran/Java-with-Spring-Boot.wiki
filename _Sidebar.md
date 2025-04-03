@@ -1,6 +1,8 @@
 ## 📌 Índice
 
 * [Home](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki)
+* [Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing)
+* [Referências](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Reference)
 
 ### Spring Boot 3 - Quick Start
 
@@ -18,11 +20,10 @@
 * [11 Injecting Custom Application Properties](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/11%E2%80%90Injecting-Custom-Application-Properties)
 * [12 Configuring the Spring Boot Server](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/12%E2%80%90Configuring-the-Spring-Boot-Server)
 
-### Outros Conceitos
+### Outros
 
-* [Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing)
 * [Princípios HATEOAS](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/HATEOAS-Principles)
-* [Referências](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Reference)
+
 
 
 
