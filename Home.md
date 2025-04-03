@@ -76,4 +76,4 @@ O curso aborda os seguintes tópicos:
     mvn spring-boot:run
     ```
 
-* Para mais detalhes, acesse a página [Guia de Uso]().
+* Para mais detalhes, acesse a página [Guia de Uso](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/User-Guide).
