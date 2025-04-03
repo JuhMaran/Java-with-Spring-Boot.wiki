@@ -13,8 +13,6 @@ Bem-vindo ao curso! O objetivo principal é ensinar como criar aplicações Java
 
 Os códigos-fonte e materiais do curso estão disponíveis para download. Nas próximas aulas, serão fornecidos os links para acessá-los. Caso tenha dúvidas, poste no fórum de discussão do curso.
 
----
-
 ## 2. Como Aproveitar o Curso e Obter Ajuda
 
 ### **Como Estudar**
@@ -34,8 +32,6 @@ Se encontrar dificuldades, siga estas etapas:
     - Inclua seu código-fonte e arquivos de configuração relevantes.
     - A equipe do curso responderá em até 24 horas.
 
----
-
 ## 3. Download do Código-Fonte, PDFs e Links
 
 ### **Baixar o Código-Fonte**
@@ -53,7 +49,6 @@ Você tem três opções:
     git clone https://github.com/darbyluv2code/spring-boot-3-spring-6-hibernate-for-beginners
     ```
     
-
 Todas as opções levam ao mesmo código. Escolha a que preferir.
 
 **[Baixar PDFs](https://www.luv2code.com/downloads/udemy-spring-boot-3/spring-boot-3-pdfs.zip)**
@@ -76,8 +71,6 @@ Se receber um erro como **"File Names Too Long"**, tente:
 ### **Links do Curso**
 
 Uma lista com todos os links apresentados nos slides está disponível para consulta.
-
----
 
 ## 4. Verificando o Ambiente de Desenvolvimento Java
 
