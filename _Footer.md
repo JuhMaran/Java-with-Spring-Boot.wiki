@@ -17,7 +17,7 @@ Se você encontrar algum erro ou desejar contribuir, confira as orientações ab
 
 Contribuições são bem-vindas! Se deseja sugerir melhorias ou corrigir erros, siga os passos:
 
-1. **Verifique** se sua sugestão já não está em uma [Issue aberta](https://github.com/JulianeMaran32/Java-with-Spring-Boot/issues).
+1. **Verifique** se sua sugestão já não está em uma [Issue aberta](https://github.com/JulianeMaran32/Java-with-Spring-Boot/Issues).
 2. **Crie um Fork** do repositório e faça as alterações.
 3. **Envie um Pull Request** explicando suas mudanças.
 
