@@ -10,8 +10,8 @@ Se você encontrar algum erro ou desejar contribuir, confira as orientações ab
 
 - 📖 [Documentação Oficial do Spring](https://spring.io/docs)
 - 🐙 [Repositório no GitHub](https://github.com/JulianeMaran32/Java-with-Spring-Boot)
-- 🚀 [Guia de Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot)
-- ❓ [Abrir uma Issue](https://github.com/JulianeMaran32/Java-with-Spring-Boot/issues)
+- 🚀 [Guia de Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing)
+- ❓ [Abrir uma Issue](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Issues)
 
 ## 🤝 Contribuições
 
