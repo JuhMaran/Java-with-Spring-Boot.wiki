@@ -25,7 +25,21 @@ Contribuições são bem-vindas! Se deseja sugerir melhorias ou corrigir erros, 
 
 Este projeto está licenciado sob a **[Apache License](https://github.com/JulianeMaran32/Java-with-Spring-Boot/blob/main/LICENSE)**.
 
-Autor(a): [Juliane Maran](https://github.com/JulianeMaran32)  
-Dúvidas, entre em contato pelo [e-mail](mailto:julianemaran@gmail.com)
+## 📞 Contato
 
-📅 Última atualização: *02/04/2025*  
+- **Email:** [Juliane Maran](mailto:julianemaran@gmail.com)
+- **LInkedIn:** [Juliane Maran](www.linkedin.com/in/juliane-maran)
+- **GitHub Repo:** [Java-with-Spring-Boot](https://github.com/JulianeMaran32/Java-with-Spring-Boot)
+
+## 💡 Créditos
+
+Este projeto foi inspirado pelo curso **"[NEW] Spring Boot 3, Spring 6 & Hibernate for Beginners"** disponível na
+plataforma Udemy.
+
+## 🔄 Última Atualização
+
+📅 Última atualização: *02/04/2025*   
+
+## 🔖 Versão
+
+Versão Atual: 1.0.0.
