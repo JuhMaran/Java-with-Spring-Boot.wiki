@@ -17,11 +17,11 @@ Este repositório contém o código-fonte das atividades realizadas no curso **"
 
 ### Principais seções da Wiki
 
-- [Introdução ao Projeto](./Introducao-ao-Projeto)
-- [Anotações do Curso](./Anotacoes-do-Curso)
-- [Configuração do Ambiente](./Configuracao-do-Ambiente)
-- [Exemplos de Código](./Exemplos-de-Codigo)
-- [Autenticação e Segurança](./Autenticacao-e-Seguranca)
+- [Introdução ao Projeto]()
+- [Anotações do Curso]()
+- [Configuração do Ambiente]()
+- [Exemplos de Código]()
+- [Autenticação e Segurança]()
 
 📂 **Repositório GitHub:** [Acesse aqui](https://github.com/JulianeMaran32/Java-with-Spring-Boot)
 
@@ -75,4 +75,4 @@ O curso aborda os seguintes tópicos:
     mvn spring-boot:run
     ```
 
-* Para mais detalhes, acesse a página [Guia de Uso](./Guia-de-Uso).
+* Para mais detalhes, acesse a página [Guia de Uso]().
