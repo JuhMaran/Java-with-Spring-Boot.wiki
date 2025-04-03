@@ -52,8 +52,6 @@ info.app.version=1.0.0
 
 Depois de configurar, acessar `/actuator/info` retornará um JSON com essas informações.
 
----
-
 ## 19. Spring Boot Actuator - Acessando os Endpoints (Parte 1)
 
 Agora vamos testar os endpoints do Actuator na prática.
@@ -79,8 +77,6 @@ Agora vamos testar os endpoints do Actuator na prática.
 
 1. Agora acesse `http://localhost:8080/actuator/info`. Inicialmente, ele estará vazio, mas podemos configurá-lo conforme o passo anterior.
 
----
-
 ## 20. Spring Boot Actuator - Acessando os Endpoints (Parte 2)
 
 ### **Passo 3: Melhorando a Visualização do JSON**
@@ -99,9 +95,18 @@ Agora que já configuramos e testamos `/health` e `/info`, podemos testar outros
 
 Por padrão, os endpoints do Actuator podem ser acessados livremente. No entanto, em ambientes de produção, é recomendado restringir o acesso com autenticação. Nos próximos tópicos, veremos como proteger os endpoints com **Spring Security**.
 
----
-
 ## 22. Spring Boot Actuator - Securing Endpoints - Coding
+
+Xxxxxxxxxxxxxxxxxxxxxx  
+Xxxxxxxxxxxxxxxxxxxxxx  
+Xxxxxxxxxxxxxxxxxxxxxx  
+Xxxxxxxxxxxxxxxxxxxxxx  
+Xxxxxxxxxxxxxxxxxxxxxx  
+Xxxxxxxxxxxxxxxxxxxxxx  
+Xxxxxxxxxxxxxxxxxxxxxx  
+Xxxxxxxxxxxxxxxxxxxxxx  
+Xxxxxxxxxxxxxxxxxxxxxx  
+Xxxxxxxxxxxxxxxxxxxxxx  
 
 ---
 
