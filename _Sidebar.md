@@ -1,36 +1,34 @@
 ## 📌 Índice
 
-### 🌱 Introdução
+* [Home](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki)
 
-- [Spring Boot 3 Quick Start](Spring-Boot-3-Quick-Start)
-- [Spring Core](Spring-Core)
+### Spring Boot 3 - Quick Start
 
-### 🚀 Desenvolvimento de APIs REST
+* [00 Introduction](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/00%E2%80%90Introduction)
+* [01 Spring Boot Overview](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/01%E2%80%90Spring-Boot-Overview)
+* [02 Spring Boot Initializr Demo](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/02%E2%80%90Spring-Boot-Initializr-Demo)
+* [03 Spring Boot - Create a Rest Controller](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/03%E2%80%90Spring-Boot%E2%80%90Create-a-Rest-Controller)
+* [04 Spring Projects](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/04%E2%80%90Spring-Projects)
+* [05 Maven](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/04%E2%80%90Spring-Projects)
+* [06 Exploring Spring Boot Project Files](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/06%E2%80%90Exploring-Spring-Boot-Project-Files)
+* [07 Spring Boot Starters & Parent](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/07%E2%80%90Spring-Boot-Starters-&-Parent)
+* [08 Spring Boot DevTools](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/08%E2%80%90Spring-Boot-DevTools)
+* [09 Spring Boot Actuator](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/09%E2%80%90Spring-Boot-Actuator)
+* [10 Run Spring Boot apps from the Command Line](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/10%E2%80%90Run-Spring-Boot-apps-from-the-Command-Line)
+* [11 Injecting Custom Application Properties](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/11%E2%80%90Injecting-Custom-Application-Properties)
+* [12 Configuring the Spring Boot Server](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/12%E2%80%90Configuring-the-Spring-Boot-Server)
 
-- [Spring REST APIs](Spring-REST-APIs)
-- [Spring REST API CRUD](Spring-REST-API-CRUD)
+### Outros Conceitos
 
-### 📦 Persistência de Dados
+* [Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing)
+* [Princípios HATEOAS](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/HATEOAS-Principles)
+* [Referências](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Reference)
 
-- [Spring Boot and Spring Data JPA](Spring-Boot-and-Spring-Data-JPA)
-- [Hibernate/JPA CRUD](Hibernate-JPA-CRUD)
-- [JPA/Hibernate Advanced Mappings](JPA-Hibernate-Advanced-Mappings)
 
-### 🔐 Segurança
 
-- [REST API Security](REST-API-Security)
-- [Spring Security](Spring-Security)
-- [Spring MVC Security](Spring-MVC-Security)
 
-### 🎨 Desenvolvimento Web
 
-- [Spring MVC](Spring-MVC)
-- [Spring MVC CRUD](Spring-MVC-CRUD)
-- [Spring MVC Validation](Spring-MVC-Validation)
-- [Spring Boot and Thymeleaf](Spring-Boot-and-Thymeleaf)
-- [Spring Boot, Thymeleaf and Database CRUD](Spring-Boot-Thymeleaf-Database-CRUD)
 
-### ⚡ Outros Conceitos
 
-- [AOP: Aspect Oriented Programming](AOP-Aspect-Oriented-Programming)
-- [Maven](Maven)
+
+
