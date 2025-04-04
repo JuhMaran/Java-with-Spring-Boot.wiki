@@ -89,10 +89,16 @@ Esse plugin permite:
 
 Se tiver dúvidas sobre qual opção escolher, use a que for mais prática para você no momento. Ambas são úteis, e conhecer as duas é importante para desenvolvimento, testes e implantação em produção.
 
+## 24. Preparando a Aplicação para Executar na Linha de Comando
 
-## 24. Run Spring Boot apps from the Command Line - Prep
+Antes de iniciar, siga os passos abaixo:
 
-Xxxxxxxxxxxxxxx
+1. Se sua aplicação estiver rodando na IDE, pare a execução.
+2. Abra o arquivo pom.xml e remova dependências desnecessárias, como o Actuator e a Segurança, para simplificar o processo.
+3. Salve as alterações.
+4. Feche a IDE.
+
+Agora sua aplicação está pronta para ser executada diretamente da linha de comando! Dependendo do seu sistema operacional, os comandos podem variar. Em breve, haverá tutoriais específicos para Windows, Mac e Linux.
 
 ## 25. Run Spring Boot apps from the Command Line - Microsoft Windows
 
