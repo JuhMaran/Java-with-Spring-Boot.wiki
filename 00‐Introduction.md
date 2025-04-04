@@ -41,7 +41,7 @@ Você tem três opções:
 1. **Baixar o arquivo ZIP:**
     - Arquivo: `spring-boot-3-spring-6-hibernate-for-beginners-main.zip`
 2. **Baixar do GitHub:**
-    - [[Repositório no GitHub](https://github.com/darbyluv2code/spring-boot-3-spring-6-hibernate-for-beginners)](https://github.com/darbyluv2code/spring-boot-3-spring-6-hibernate-for-beginners)
+    - [Repositório no GitHub](https://github.com/darbyluv2code/spring-boot-3-spring-6-hibernate-for-beginners)
     - No site, clique em **Code > Download ZIP**.
 3. **Baixar via linha de comando:**
     
@@ -60,8 +60,7 @@ Os slides estão disponíveis para download:
 
 Se receber um erro como **"File Names Too Long"**, tente:
 
-- Usar o **7Zip** para extrair arquivos ZIP:
-[[Baixar 7Zip](https://www.7-zip.org/download.html)](https://www.7-zip.org/download.html)
+- Usar o **7Zip** para extrair arquivos ZIP: [Baixar 7Zip](https://www.7-zip.org/download.html)
 - Se estiver usando `git clone`, rode este comando antes:
     
     ```
@@ -81,7 +80,7 @@ Antes de prosseguir, verifique se você tem os seguintes itens instalados:
 
 ### **Baixando o IntelliJ**
 
-O IntelliJ Community pode ser baixado [[neste link](https://www.jetbrains.com/idea/download/)](https://www.jetbrains.com/idea/download/). Escolha a "Community Edition" (gratuita). Se preferir, a versão Ultimate também pode ser usada.
+O IntelliJ Community pode ser baixado [neste link](https://www.jetbrains.com/idea/download/). Escolha a "Community Edition" (gratuita). Se preferir, a versão Ultimate também pode ser usada.
 
 ### **Testando sua Instalação**
 
