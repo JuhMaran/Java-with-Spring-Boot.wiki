@@ -51,16 +51,15 @@ Você tem três opções:
     
 Todas as opções levam ao mesmo código. Escolha a que preferir.
 
-**[Baixar PDFs](https://www.luv2code.com/downloads/udemy-spring-boot-3/spring-boot-3-pdfs.zip)**
+### **Baixar PDFs do Curso**
 
-Os slides estão disponíveis para download:
-[Baixar PDFs](https://www.luv2code.com/downloads/udemy-spring-boot-3/spring-boot-3-pdfs.zip)
+Os slides estão disponíveis para download: [Baixar PDFs](https://www.luv2code.com/downloads/udemy-spring-boot-3/spring-boot-3-pdfs.zip)
 
 ### **Erros ao Baixar (Windows)**
 
 Se receber um erro como **"File Names Too Long"**, tente:
 
-- Usar o **7Zip** para extrair arquivos ZIP: [Baixar 7Zip](https://www.7-zip.org/download.html)
+- Usar o **7Zip** para extrair arquivos ZIP (ou outra ferramenta): [Baixar 7Zip](https://www.7-zip.org/download.html)
 - Se estiver usando `git clone`, rode este comando antes:
     
     ```
