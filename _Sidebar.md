@@ -24,7 +24,7 @@
 
 ### Spring Core
 
-* [Inversion of Control]()
+* [Inversion of Control](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/14%E2%80%90Inversion-of-Control)
 * [Defining Dependency Injection]()
 * [Constructor Injection]()
 * [Componnet Scanning]()
