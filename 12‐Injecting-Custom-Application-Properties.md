@@ -63,8 +63,6 @@ Antes de começar, **pare a execução do seu app Spring Boot**, caso ele esteja
 1. Feche a janela do projeto (se quiser organizar).
 2. Copie/abra a pasta do projeto.
 
----
-
 ### Etapa 1: Criar propriedades personalizadas
 
 Edite o arquivo `application.properties`:
