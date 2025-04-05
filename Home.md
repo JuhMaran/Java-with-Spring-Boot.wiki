@@ -53,7 +53,7 @@ O curso aborda os seguintes tópicos:
 * Faça suas alterações e abra um **Pull Request**
 * Relate bugs ou sugira melhorias na aba **Issues**
 
-📌 Para mais detalhes, consulte a página [Como Contribuir](./others/Contributing.md).
+📌 Para mais detalhes, consulte a página [Como Contribuir](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing).
 
 ## 🚀 Como Usar o Projeto
 
@@ -76,4 +76,4 @@ O curso aborda os seguintes tópicos:
     mvn spring-boot:run
     ```
 
-* Para mais detalhes, acesse a página [Guia de Uso](./others/User-Guide.md).
+* Para mais detalhes, acesse a página [Guia de Uso](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/User-Guide).
