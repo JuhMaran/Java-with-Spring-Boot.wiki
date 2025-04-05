@@ -16,7 +16,13 @@ Imagine a seguinte situação:
 
 Sua aplicação precisa de um treinador para fornecer um treino diário:
 
-![Coding Scenario](../images/Inversion_of_Control_01_Coding_Scenario.png)
+```mermaid
+flowchart LR
+    A[My App] -- getDailyWorkout() --> B[CricketCoach]
+    B -- resposta --> A
+    style A fill:#f9caca,stroke:#c96c6c,stroke-width:2px,rx:10,ry:10
+    style B fill:#e4d4f5,stroke:#7e5dbb,stroke-width:2px,rx:10,ry:10
+```
 
 Com isso, você faz chamadas diretamente para o objeto `CricketCoach`.
 
@@ -28,7 +34,23 @@ Agora, digamos que você queira mudar o treinador para outro esporte, como beise
 
 A melhor solução seria algo assim:
 
-![Ideal Solution](../images/Inversion_of_Control_01_Ideal_Solution.png)
+```mermaid
+flowchart TB
+    A[My App] -- "give me a 'Coach' object" --> B[Object Factory]
+    B --> A
+
+    B --> C[Configuração]
+    C -.-> D[CricketCoach]
+    C -.-> E[HockeyCoach]
+    C -.-> F[BaseballCoach]
+
+    style A fill:#f9caca,stroke:#c96c6c,stroke-width:2px,rx:10,ry:10
+    style B fill:#d3f0d6,stroke:#5c996f,stroke-width:2px,rx:10,ry:10
+    style C fill:#ffffff,stroke:#000000,stroke-width:1px
+    style D fill:#e4d4f5,stroke:#7e5dbb,stroke-width:2px,rx:10,ry:10
+    style E fill:#f7ebc6,stroke:#caa900,stroke-width:2px,rx:10,ry:10
+    style F fill:#dde9fc,stroke:#5f8edc,stroke-width:2px,rx:10,ry:10
+```
 
 - A **Fábrica de Objetos** é responsável por criar o treinador correto com base em uma **configuração**.
 - Sua aplicação apenas solicita um treinador e usa a resposta.
@@ -40,18 +62,26 @@ A melhor solução seria algo assim:
 
 O **Container Spring** atua como essa Fábrica de Objetos inteligente.
 
-![Spring Container](../images/Inversion_of_Control_01_Spring_Container.png)
-
 ```mermaid
-graph TD
-    A[My App] -->|Solicita Coach| B[Object Factory]
-    B --> C[Configuracao]
+flowchart TB
+    subgraph Spring
+        B[Object Factory]
+    end
 
+    A[My App] -- "give me a 'Coach' object" --> B
+    B --> A
+
+    B --> C[Configuração]
     C -.-> D[CricketCoach]
     C -.-> E[HockeyCoach]
     C -.-> F[BaseballCoach]
 
-    B -->|Retorna Coach| A
+    style A fill:#f9caca,stroke:#c96c6c,stroke-width:2px,rx:10,ry:10
+    style B fill:#d3f0d6,stroke:#5c996f,stroke-width:2px,rx:10,ry:10
+    style C fill:#ffffff,stroke:#000000,stroke-width:1px
+    style D fill:#e4d4f5,stroke:#7e5dbb,stroke-width:2px,rx:10,ry:10
+    style E fill:#f7ebc6,stroke:#caa900,stroke-width:2px,rx:10,ry:10
+    style F fill:#dde9fc,stroke:#5f8edc,stroke-width:2px,rx:10,ry:10
 ```
 
 O que o Spring faz por você:
