@@ -16,7 +16,12 @@ Imagine a seguinte situação:
 
 Sua aplicação precisa de um treinador para fornecer um treino diário:
 
-![](../images/Inversion_of_Control_01_Coding_Scenario.png)
+```txt
+My App - getDailyWorkout() -> CricketCoach
+My App <- CricketCoach
+```
+
+![Coding Scenario](../images/Inversion_of_Control_01_Coding_Scenario.png)
 
 Com isso, você faz chamadas diretamente para o objeto `CricketCoach`.
 
@@ -28,7 +33,12 @@ Agora, digamos que você queira mudar o treinador para outro esporte, como beise
 
 A melhor solução seria algo assim:
 
-![](../images/Inversion_of_Control_01_Ideal_Solution.png)
+```txt
+My App - give me a "Coach" object -> Object Factory - configuration -> CricketCoach, HockeyCoach,
+Object Factory -> My App
+```
+
+![Ideal Solution](../images/Inversion_of_Control_01_Ideal_Solution.png "Ideal Solution")
 
 - A **Fábrica de Objetos** é responsável por criar o treinador correto com base em uma **configuração**.
 - Sua aplicação apenas solicita um treinador e usa a resposta.
@@ -40,7 +50,12 @@ A melhor solução seria algo assim:
 
 O **Container Spring** atua como essa Fábrica de Objetos inteligente.
 
-![](../images/Inversion_of_Control_01_Spring_Container.png)
+```txt
+My App - give me a "Coach" object -> Object Factory (Spring) - configuration -> CricketCoach, HockeyCoach, BaseballCoach
+Object Factory -> My App
+```
+
+![Spring Container](../images/Inversion_of_Control_01_Spring_Container.png)
 
 O que o Spring faz por você:
 
