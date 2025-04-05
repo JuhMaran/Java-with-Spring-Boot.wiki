@@ -74,6 +74,7 @@
 ### Outros
 
 * [Princípios HATEOAS](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/HATEOAS-Principles)
+* [Dependências - pom.xml](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Dependencies)
 * [Course Summary]()
 * [Appendix]()
 * [Bonus]()
