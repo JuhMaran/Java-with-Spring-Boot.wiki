@@ -100,10 +100,115 @@ Antes de iniciar, siga os passos abaixo:
 
 Agora sua aplicação está pronta para ser executada diretamente da linha de comando! Dependendo do seu sistema operacional, os comandos podem variar. Em breve, haverá tutoriais específicos para Windows, Mac e Linux.
 
-## 25. Run Spring Boot apps from the Command Line - Microsoft Windows
+## 25. Executar aplicativos Spring Boot pela linha de comando - Microsoft Windows
 
-Xxxxxxxxxxxxxxx
+Neste passo, você vai aprender como rodar um aplicativo Spring Boot usando o prompt de comando do Windows, sem precisar de uma IDE (como o IntelliJ ou Eclipse).
 
-## 26. Run Spring Boot apps from the Command Line - macOS / Linux
+### Passo a passo:
 
-Xxxxxxxxxxxxxxx
+1. **Atenção:** Evite colocar seus projetos em pastas com espaços no nome. Isso pode causar erros na execução.  
+   Exemplo ruim: `C:\Meus Projetos\Spring Boot`  
+   Exemplo bom: `C:\Projetos\spring-boot`
+
+2. **Abrir o Prompt de Comando:**  
+   Pressione `Win + S`, digite `cmd` e pressione Enter.
+
+3. **Verificar se o Java está instalado corretamente:**  
+   No prompt de comando, digite:
+   ```
+   echo %JAVA_HOME%
+   java --version
+   ```
+    - Se os dois comandos mostrarem um resultado, o Java está instalado corretamente.
+    - Se um deles não funcionar, o Java está mal instalado.  
+      Veja este vídeo para instalar corretamente: [Link do vídeo](https://www.youtube.com/watch?v=UxmzxT4YglQ)
+
+4. **Ir até o diretório do projeto:**  
+   Copie o caminho da pasta onde está seu projeto.  
+   Exemplo:
+   ```
+   cd C:\Users\julia\Desktop\cursos\Java-with-Spring-Boot\01-spring-boot-overview\overview
+   ```
+
+5. **Empacotar o projeto:**  
+   Isso criará um arquivo `.jar` do seu app.
+   ```
+   mvnw package
+   ```
+
+6. **Rodar o aplicativo:**  
+   Após empacotar, será criado um arquivo `.jar` dentro da pasta `target`.  
+   Para rodar o app:
+   ```
+   java -jar target\overview-0.0.1-SNAPSHOT.jar
+   ```
+   O app iniciará e poderá ser acessado no navegador pelo endereço: [http://localhost:8080](http://localhost:8080)
+
+7. **Parar o aplicativo:**  
+   No prompt de comando, pressione `Ctrl + C`.
+
+8. **Outra forma de rodar (sem usar o .jar):**  
+   Você pode usar o plugin do Spring Boot do Maven:
+   ```
+   mvnw spring-boot:run
+   ```
+
+✅ Pronto! Você conseguiu rodar o app diretamente pela linha de comando no Windows.
+
+## 26. Executar aplicativos Spring Boot pela linha de comando - macOS / Linux
+
+Agora vamos ver como rodar o mesmo projeto, mas usando o terminal do macOS ou do Linux.
+
+### Passo a passo:
+
+1. **Abra o Terminal.**
+
+2. **Acesse o diretório do projeto:**
+   ```
+   cd caminho/para/seu/projeto
+   ```
+   Exemplo:
+   ```
+   cd ~/dev/dev-spring-boot/05-command-line-demo
+   ```
+
+3. **Empacotar o projeto:**
+   ```
+   ./mvnw package
+   ```
+    - Isso vai criar um arquivo `.jar` na pasta `target/`.
+    - Se você já tiver o Maven instalado, pode usar `mvn package`.
+
+4. **Executar o aplicativo:**
+   Vá até a pasta `target`:
+   ```
+   cd target
+   ls
+   ```
+   Localize o arquivo `.jar` gerado e rode o app:
+   ```
+   java -jar mycoolapp-0.0.1-SNAPSHOT.jar
+   ```
+
+5. **Acessar o app no navegador:**  
+   Vá para [http://localhost:8080](http://localhost:8080)
+
+   Exemplos de endpoints:
+    - `/` → mostra "Hello, World!"
+    - `/workout` → exibe uma mensagem de treino
+    - `/fortune` → mostra uma frase de sorte
+
+6. **Parar o aplicativo:**
+   Pressione `Ctrl + C` no terminal.
+
+7. **Executar o app com o plugin do Maven (alternativa):**  
+   Suba um nível na pasta:
+   ```
+   cd ..
+   ```
+   Depois rode:
+   ```
+   ./mvnw spring-boot:run
+   ```
+
+✅ Pronto! Agora você sabe como executar seu app Spring Boot no macOS ou Linux sem usar nenhuma IDE.
