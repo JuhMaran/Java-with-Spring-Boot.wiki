@@ -39,7 +39,20 @@ A melhor solução seria algo assim:
 ### O Container Spring
 
 O **Container Spring** atua como essa Fábrica de Objetos inteligente.
+
 ![Spring Container](../images/Inversion_of_Control_01_Spring_Container.png)
+
+```mermaid
+graph TD
+    A[My App] -->|Solicita Coach| B[Object Factory]
+    B --> C[Configuracao]
+
+    C -.-> D[CricketCoach]
+    C -.-> E[HockeyCoach]
+    C -.-> F[BaseballCoach]
+
+    B -->|Retorna Coach| A
+```
 
 O que o Spring faz por você:
 
