@@ -30,9 +30,20 @@
 * [17 Componnet Scanning](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/17%E2%80%90Component-Scanning)
 * [18 Setter Injection]()
 * [19 Qualifiers]()
+* [20 Primary]()
+* [21 Lazy Initialization]()
+* [22 Bean Scopes]()
+* [23 Bean Lifecycle Methods]()
+* [24 Java Config Bean]()
 
 ### Hibernate / JPA CRUD
 
+* [25 Hibernate / JPA / JDBC]()
+* [26 Setting Up Development Environment]()
+* [27 Setting Up Database Table]()
+* [28 Setting Up Spring Boot Project]()
+* [29 JPA Annotations]()
+* [30 Saving a Java Object with JPA]()
 * [Xxxxx]()
 * [Xxxxx]()
 
