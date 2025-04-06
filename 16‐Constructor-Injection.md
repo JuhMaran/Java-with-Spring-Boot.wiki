@@ -154,3 +154,92 @@ Então, por que a IDE acha que ela não está sendo usada?
 Se você tiver certeza de que sua aplicação está funcionando corretamente e a classe está sendo usada pelo Spring, **pode ignorar esse aviso da IDE**.
 
 Esse tipo de situação é comum em projetos que usam injeção de dependência. A IDE só não consegue acompanhar o que o Spring faz por trás das cortinas.
+
+Claro! Abaixo está a reescrita do tópico 37, com uma linguagem mais clara e acessível para iniciantes, mantendo a numeração original:
+
+## 37. Injeção por Construtor – O que acontece nos bastidores
+
+### Como o Spring processa sua aplicação
+
+Veja os arquivos a seguir:
+
+**Arquivo: Coach.java**
+```java
+public interface Coach {
+    String getDailyWorkout();
+}
+```
+
+**Arquivo: CricketCoach.java**
+```java
+@Component
+public class CricketCoach implements Coach {
+    @Override
+    public String getDailyWorkout() {
+        return "Pratique boliche rápido por 15 minutos!!!";
+    }
+}
+```
+
+**Arquivo: DemoController.java**
+```java
+@RestController
+public class DemoController {
+
+    private Coach myCoach;
+
+    @Autowired
+    public DemoController(Coach myCoach) {
+        this.myCoach = myCoach;
+    }
+
+    @GetMapping("/dailyworkout")
+    public String getDailyWorkout() {
+        return myCoach.getDailyWorkout();
+    }
+}
+```
+
+### O que o Spring faz nos bastidores?
+
+O Spring cuida da criação dos objetos e da **injeção de dependência**, ou seja, ele monta os componentes da aplicação para você, automaticamente. Por exemplo, o Spring executa algo como:
+
+```java
+Coach theCoach = new CricketCoach();
+DemoController demoController = new DemoController(theCoach);
+```
+
+Ou seja, ele **cria um `CricketCoach`** e **injeta** essa dependência no `DemoController` por meio do construtor.
+
+### Mas e se eu usasse `new` diretamente? Não é a mesma coisa?
+
+Pode parecer que sim. Talvez você pense:
+
+> “Eu poderia fazer isso sozinho com `new`. Por que usar o Spring?”
+
+Essa é uma pergunta válida. Mas o Spring vai muito além da simples criação de objetos com `new`. Ele oferece:
+
+- **Inversão de Controle (IoC)**: você não precisa se preocupar com como os objetos são criados e conectados.
+- **Injeção de Dependência (DI)**: o Spring injeta automaticamente os objetos certos nos lugares certos.
+
+Esses conceitos, por si só, já ajudam a deixar o código mais limpo, organizado e fácil de manter.
+
+### E qual o verdadeiro poder do Spring?
+
+Embora pareça simples agora, o **Spring foi criado para aplicações grandes e complexas**, especialmente em ambientes empresariais. Ele oferece muitos recursos avançados, como:
+
+- Acesso a banco de dados e controle de transações
+- Criação de APIs REST com Spring MVC
+- Segurança e autenticação
+- Integração com mensageria e serviços externos
+- Suporte a testes automatizados
+- E muito mais
+
+Mais adiante no curso, vamos criar uma **API REST completa com operações CRUD** e acesso ao banco de dados. Aí sim você verá o poder real do Spring em ação.
+
+### Conclusão
+
+Neste momento, pode parecer que usar `new` daria o mesmo resultado. Mas o Spring **automatiza e gerencia** tudo isso para você em aplicações reais, onde há dezenas ou centenas de componentes.
+
+Então, fique tranquilo: estamos apenas começando. As partes mais interessantes e úteis do Spring ainda estão por vir!
+
