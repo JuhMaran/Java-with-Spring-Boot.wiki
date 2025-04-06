@@ -4,6 +4,7 @@
 * [Guia de Contribuição](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Contributing)
 * [Abrir uma Issues](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Issues)
 * [Referências](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Reference)
+* [Finishing the course](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Finishing-the-course)
 
 ### Spring Boot 3 - Quick Start
 
