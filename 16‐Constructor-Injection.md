@@ -129,3 +129,28 @@ Se o DevTools não estiver recarregando automaticamente:
 
 Com essas opções ativadas, alterações salvas no código serão recarregadas automaticamente.
 
+## 36. Aviso da IDE – "No Usages" (Sem Uso)
+
+**Apareceu um aviso como "no usages" na sua IDE?**  
+Não se preocupe, isso é comum ao trabalhar com Spring.
+
+O Spring é um framework que funciona de forma **dinâmica**. Isso significa que muitas coisas acontecem *em tempo de execução* (ou seja, enquanto a aplicação está rodando). Por isso, **sua IDE pode não conseguir identificar que uma determinada classe ou método está sendo usado**, mesmo que esteja.
+
+### Exemplo:
+
+A IDE pode mostrar um aviso dizendo que a classe `CricketCoach` **não está sendo usada**. Mas sabemos que ela está! Afinal, executamos o projeto e vimos a mensagem "Pratique boliche rápido por 15 minutos", que vem justamente dessa classe.
+
+Então, por que a IDE acha que ela não está sendo usada?
+
+### Motivo:
+
+- No Spring, **não chamamos diretamente a classe de implementação** (`CricketCoach`) no nosso código.
+- Em vez disso, usamos **uma interface** (`Coach`) e deixamos o Spring escolher e injetar a implementação certa automaticamente.
+- Isso tudo acontece "nos bastidores", durante a execução da aplicação.
+- Como a IDE analisa o código *estaticamente* (sem rodar a aplicação), ela **não consegue ver essa ligação dinâmica feita pelo Spring**.
+
+### Conclusão:
+
+Se você tiver certeza de que sua aplicação está funcionando corretamente e a classe está sendo usada pelo Spring, **pode ignorar esse aviso da IDE**.
+
+Esse tipo de situação é comum em projetos que usam injeção de dependência. A IDE só não consegue acompanhar o que o Spring faz por trás das cortinas.
