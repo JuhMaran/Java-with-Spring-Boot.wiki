@@ -28,7 +28,7 @@
 * [15 Defining Dependency Injection](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/15%E2%80%90Defining-Dependency-Injection)
 * [16 Constructor Injection](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/16%E2%80%90Constructor-Injection)
 * [17 Componnet Scanning](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/17%E2%80%90Component-Scanning)
-* [18 Setter Injection]()
+* [18 Setter Injection](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/18%E2%80%90Setter%E2%80%90Injection)
 * [19 Qualifiers]()
 * [20 Primary]()
 * [21 Lazy Initialization]()
