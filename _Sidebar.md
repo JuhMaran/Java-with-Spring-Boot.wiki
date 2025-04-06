@@ -29,7 +29,7 @@
 * [16 Constructor Injection](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/16%E2%80%90Constructor-Injection)
 * [17 Componnet Scanning](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/17%E2%80%90Component-Scanning)
 * [18 Setter Injection](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/18%E2%80%90Setter%E2%80%90Injection)
-* [19 Qualifiers]()
+* [19 Annotation Autowiring and Qualifiers](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/19%E2%80%90Annotation-Autowiring-and-Qualifiers)
 * [20 Primary]()
 * [21 Lazy Initialization]()
 * [22 Bean Scopes]()
