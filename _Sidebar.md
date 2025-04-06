@@ -76,6 +76,7 @@
 * [Princípios HATEOAS](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/HATEOAS-Principles)
 * [Dependências - pom.xml](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Dependencies)
 * [Inversão de Controle e Injeção de Dependência](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Inversion-of-Control-and-Dependency-Injection)
+* [Bean](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/Bean)
 * [Course Summary]()
 * [Appendix]()
 * [Bonus]()
