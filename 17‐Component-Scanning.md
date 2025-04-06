@@ -107,20 +107,70 @@ Assim, você informa ao Spring exatamente quais pacotes ele deve escanear em bus
 * Por padrão, ele escaneia apenas o pacote principal e seus subpacotes.
 * Se quiser usar pacotes diferentes, você precisa configurá-los manualmente usando `scanBasePackages`.
 
-## 39. Component Scanning - Coding - Part 1
+## 39. Varredura de Componentes - Codificando - Parte 1
 
-```java
+### Organização Inicial do Projeto
+
+**Passos iniciais:**
+- Pare todas as aplicações que estiverem em execução.
+- Feche todas as janelas abertas no IntelliJ ou outro editor.
+
+**Criar novos pacotes:**
+- Crie um pacote chamado `rest` e mova a classe `DemoController` para ele.
+- Crie um pacote chamado `common` e mova as classes `Coach` e `CricketCoach` para esse novo pacote.
+
+Esses novos pacotes são **subpacotes** do pacote principal da aplicação (`com.juhmaran.springcoredemo`). Por isso, eles serão detectados automaticamente pela varredura padrão de componentes do Spring Boot.
+
+**Executar a aplicação:**
+- Após reorganizar as classes nos novos pacotes, execute novamente a aplicação.
+- Caso ocorra algum erro relacionado à configuração (`ConfigurationClassParser`), tente limpar e reconstruir o projeto (Build > Rebuild Project).
+- Acesse o endpoint no navegador: `http://localhost:8080/dailyworkout`.
+- Se tudo estiver funcionando corretamente, a resposta será exibida normalmente.
+
+### Conclusão:
+
+A reorganização em subpacotes funcionou corretamente porque o Spring Boot, por padrão, faz a varredura de componentes a partir do pacote da classe principal da aplicação e de todos os seus subpacotes.
+
+## 40. Varredura de Componentes - Codificando - Parte 2
+
+### Forçando um Erro de Propósito
+
+**Criar novo pacote:**
+- Crie um pacote fora da estrutura principal, por exemplo: `com.juhmaran.util`.
+- Mova as classes `Coach` e `CricketCoach` para esse novo pacote `util`.
+
+**Problema:**
+O pacote `com.juhmaran.util` **não** é subpacote do pacote principal da aplicação (`com.juhmaran.springcoredemo`). Por isso, o Spring Boot **não irá escaneá-lo automaticamente**.
+
+**Resultado ao executar:**
+- A aplicação não irá iniciar.
+- A seguinte mensagem de erro será exibida:
+
+```
+APPLICATION FAILED TO START
+...
+Parameter 0 of constructor in com.juhmaran.springcoredemo.rest.DemoController required a bean of type 'com.juhmaran.util.Coach' that could not be found.
 ```
 
-## 40. Component Scanning - Coding - Part 2
+### Solução: Definir Pacotes Base para Escaneamento
+
+Para resolver isso, precisamos informar explicitamente ao Spring Boot quais pacotes ele deve escanear:
 
 ```java
+@SpringBootApplication(
+        scanBasePackages = {"com.juhmaran.springcoredemo",
+                            "com.juhmaran.util"})
+public class SpringcoredemoApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(SpringcoredemoApplication.class, args);
+    }
+}
 ```
 
+Com isso, o Spring passa a reconhecer o pacote `util` como parte da varredura de componentes. Após essa alteração, a aplicação deve iniciar normalmente e o endpoint voltará a funcionar.
 
+### Conclusão
 
-
-
-
-
-
+- O Spring Boot realiza, por padrão, a varredura apenas no pacote da aplicação principal e seus subpacotes.
+- Para que outros pacotes (fora dessa hierarquia) também sejam escaneados, é necessário incluí-los manualmente usando o atributo `scanBasePackages` na anotação `@SpringBootApplication`.
+- É recomendável manter suas classes organizadas em subpacotes da aplicação principal sempre que possível, para aproveitar a varredura padrão do Spring Boot.
