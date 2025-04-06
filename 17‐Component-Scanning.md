@@ -1,4 +1,4 @@
-## Varredura de Componentes (Component Scanning) – Visão Geral
+## 38. Varredura de Componentes (Component Scanning) – Visão Geral
 
 ### O que é a varredura de componentes?
 
@@ -107,7 +107,15 @@ Assim, você informa ao Spring exatamente quais pacotes ele deve escanear em bus
 * Por padrão, ele escaneia apenas o pacote principal e seus subpacotes.
 * Se quiser usar pacotes diferentes, você precisa configurá-los manualmente usando `scanBasePackages`.
 
+## 39. Component Scanning - Coding - Part 1
 
+```java
+```
+
+## 40. Component Scanning - Coding - Part 2
+
+```java
+```
 
 
 
