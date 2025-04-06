@@ -27,7 +27,7 @@
 * [14 Inversion of Control](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/14%E2%80%90Inversion-of-Control)
 * [15 Defining Dependency Injection](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/15%E2%80%90Defining-Dependency-Injection)
 * [16 Constructor Injection](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/16%E2%80%90Constructor-Injection)
-* [17 Componnet Scanning]()
+* [17 Componnet Scanning](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/17%E2%80%90Component-Scanning)
 * [18 Setter Injection]()
 * [19 Qualifiers]()
 
