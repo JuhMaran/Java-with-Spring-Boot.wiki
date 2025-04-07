@@ -121,7 +121,135 @@ Ela pode ser usada em:
 - Métodos setters
 - Campos (atributos)
 
-## 45. Qualifiers - Coding - Part 1
+## 45. Qualifiers - Coding - Parte 1
+
+### Voltando para injeção via construtor
+
+Vamos ajustar o controlador para usar injeção de dependência via **construtor**:
+
+```java
+@RestController
+public class DemoController {
+
+    private Coach myCoach;
+
+    @Autowired
+    public DemoController(Coach myCoach) {
+        this.myCoach = myCoach;
+    }
+
+    @GetMapping("/dailyworkout")
+    public String getDailyWorkout() {
+        return myCoach.getDailyWorkout();
+    }
+
+}
+```
+
+### Criando múltiplas implementações da interface `Coach`
+
+Vamos criar várias classes que implementam a interface `Coach`. Cada classe representa um tipo diferente de treinador:
+
+```java
+@Component
+public class CricketCoach implements Coach {
+    public String getDailyWorkout() {
+        return "Treine arremesso rápido por 15 minutos";
+    }
+}
+
+@Component
+public class TrackCoach implements Coach {
+    public String getDailyWorkout() {
+        return "Corra uma prova intensa de 5km!";
+    }
+}
+
+@Component
+public class BaseballCoach implements Coach {
+    public String getDailyWorkout() {
+        return "Pratique rebatidas por 30 minutos";
+    }
+}
+
+@Component
+public class TennisCoach implements Coach {
+    public String getDailyWorkout() {
+        return "Treine seu voleio de backhand";
+    }
+}
+```
+
+## 46. Qualifiers - Coding - Parte 2
+
+### Problema: múltiplos beans do tipo `Coach`
+
+Quando tentamos executar a aplicação, recebemos o seguinte erro:
+
+```
+Parameter 0 of constructor in com.juhmaran.springcoredemo.rest.DemoController required a single bean, but 4 were found:
+	- baseballCoach
+	- cricketCoach
+	- tennisCoach
+	- trackCoach
+```
+
+Isso acontece porque temos **várias implementações da interface `Coach`**, e o Spring não sabe qual delas deve injetar no controlador.
+
+### Solução: usar `@Qualifier` para especificar o bean
+
+Para resolver esse problema, podemos usar a anotação `@Qualifier` e indicar qual implementação deve ser usada:
+
+```java
+@RestController
+public class DemoController {
+
+    private Coach myCoach;
+
+    @Autowired
+    public DemoController(@Qualifier("baseballCoach") Coach myCoach) {
+        this.myCoach = myCoach;
+    }
+
+    @GetMapping("/dailyworkout")
+    public String getDailyWorkout() {
+        return myCoach.getDailyWorkout();
+    }
+
+}
+```
+
+**Importante:** o valor passado no `@Qualifier` deve ser o nome do bean, que por padrão é o nome da classe com a **primeira letra minúscula**. Exemplo:
+- Classe `BaseballCoach` → Bean ID: `baseballCoach`
+- Classe `TrackCoach` → Bean ID: `trackCoach`
+
+### Testando diferentes implementações
+
+Se alterarmos o `@Qualifier` para outro bean, o comportamento muda. Por exemplo:
+
+```java
+// Usando o TrackCoach
+@Qualifier("trackCoach")
+```
+
+Resultado no navegador:
+```
+"Corra uma prova intensa de 5km!"
+```
+
+```java
+// Usando o CricketCoach
+@Qualifier("cricketCoach")
+```
+
+Resultado no navegador:
+```
+"Treine arremesso rápido por 15 minutos"
+```
 
 
-## 46. Qualifiers - Coding - Part 2
+### Conclusão
+
+Com a anotação `@Qualifier`, conseguimos dizer ao Spring **exatamente qual implementação usar**, resolvendo o problema de ambiguidade quando existem múltiplos beans do mesmo tipo.
+
+Essa abordagem é muito útil quando estamos trabalhando com **injeção de dependências** e queremos manter o controle sobre qual implementação está sendo usada.
