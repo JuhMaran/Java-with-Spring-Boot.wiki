@@ -125,8 +125,6 @@ public class DemoController {
 }
 ```
 
----
-
 ### 🔁 Como funciona o carregamento?
 
 1. O usuário acessa o endpoint REST `/dailywork`.
@@ -157,10 +155,6 @@ In constructor: DemoController
 - Lazy Initialization está **desativado por padrão**.
 - Antes de ativá-lo, **teste e analise sua aplicação**.
 - Evite a **otimização prematura** — só use se realmente trouxer benefícios.
-
-Claro! Abaixo está a reescrita do conteúdo das seções 50 e 51 do módulo “2. Spring Core” com explicações mais simples e objetivas para iniciantes, mantendo a numeração original:
-
----
 
 ## 50. Lazy Initialization - Codificação - Parte 1
 
