@@ -33,7 +33,7 @@
 * [19 Annotation Autowiring and Qualifiers](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/19%E2%80%90Annotation-Autowiring-and-Qualifiers)
 * [20 Primary](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/20%E2%80%90Primary)
 * [21 Lazy Initialization](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/21%E2%80%90Lazy%E2%80%90Initialization)
-* [22 Bean Scopes]()
+* [22 Bean Scopes](https://github.com/JulianeMaran32/Java-with-Spring-Boot/wiki/22%E2%80%90Bean-Scopes)
 * [23 Bean Lifecycle Methods]()
 * [24 Java Config Bean]()
 
