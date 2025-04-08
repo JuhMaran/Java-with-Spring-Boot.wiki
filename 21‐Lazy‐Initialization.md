@@ -82,8 +82,6 @@ In constructor: CricketCoach
 In constructor: TennisCoach  
 ```
 
----
-
 ### 🧩 E os outros beans?
 
 - Se quiser aplicar Lazy Initialization a **outros beans**, será necessário adicionar `@Lazy` em cada classe.
