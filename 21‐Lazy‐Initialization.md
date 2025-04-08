@@ -21,8 +21,6 @@ public class CricketCoach implements Coach {
 
 - `getClass().getSimpleName()` imprime o nome da classe, útil para ver quais beans estão sendo instanciados.
 
----
-
 ### ▶ Quando iniciamos a aplicação:
 
 ```
@@ -33,8 +31,6 @@ In constructor: TrackCoach
 ```
 
 - Isso mostra que todos os beans são criados na inicialização, mesmo que não sejam usados ainda.
-
----
 
 ### 💤 O que é Lazy Initialization?
 
