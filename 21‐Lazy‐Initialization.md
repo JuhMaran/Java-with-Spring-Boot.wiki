@@ -1,53 +1,49 @@
 ## 49. Lazy Initialization - Visão Geral
 
-### Inicialização padrão no Spring
+### 🔄 Inicialização dos Beans
 
-- Por padrão, quando sua aplicação Spring é iniciada:
-  - Todas as classes marcadas com `@Component`, `@Service`, `@Repository`, etc., são criadas (instanciadas).
-  - O Spring cria uma instância de **todos os beans** logo no início e os deixa prontos para uso.
-  
-### Diagnóstico: Adicionando `println` no construtor
+- Por padrão, quando sua aplicação Spring inicia, **todos os beans são criados imediatamente**.
+- Isso inclui todos os beans anotados com `@Component`, `@Service`, `@Repository`, `@Controller`, etc.
+- O Spring cria uma instância de cada bean e os deixa prontos para uso.
 
-Você pode verificar quais beans estão sendo criados ao iniciar o sistema, adicionando um `System.out.println` dentro dos construtores:
+### 🛠 Diagnóstico: adicionando `println` no construtor
 
 ```java
 @Component
 public class CricketCoach implements Coach {
 
     public CricketCoach() {
-        System.out.println("No construtor: " + getClass().getSimpleName());
+        System.out.println("In constructor: " + getClass().getSimpleName());
     }
 
-    @Override
-    public String getDailyWorkout() {
-        return "Pratique suas jogadas de críquete!";
-    }
 }
 ```
 
-Faça isso para outras classes também (`BaseballCoach`, `TrackCoach`, etc.).
+- `getClass().getSimpleName()` imprime o nome da classe, útil para ver quais beans estão sendo instanciados.
 
-### Resultado ao iniciar a aplicação
+---
 
-```text
-No construtor: BaseballCoach
-No construtor: CricketCoach
-No construtor: TennisCoach
-No construtor: TrackCoach
+### ▶ Quando iniciamos a aplicação:
+
+```
+In constructor: BaseballCoach  
+In constructor: CricketCoach  
+In constructor: TennisCoach  
+In constructor: TrackCoach  
 ```
 
-Ou seja, **todos os beans são criados na inicialização**, mesmo que alguns nunca sejam usados.
+- Isso mostra que todos os beans são criados na inicialização, mesmo que não sejam usados ainda.
 
-### O que é Lazy Initialization?
+---
 
-- Com **Lazy Initialization** (inicialização preguiçosa), um bean **só será criado quando realmente for necessário**.
-- Ele será criado apenas se:
-  - For necessário para injeção de dependência.
-  - Ou for requisitado diretamente em tempo de execução.
+### 💤 O que é Lazy Initialization?
 
-### Como aplicar Lazy Initialization
+- Lazy Initialization significa que **o bean só será criado quando for realmente necessário**.
+- Um bean **só é inicializado se**:
+  - For usado em uma injeção de dependência.
+  - For solicitado diretamente no código.
 
-Basta adicionar a anotação `@Lazy` na classe:
+### 🔧 Usando `@Lazy` em uma classe
 
 ```java
 import org.springframework.context.annotation.Lazy;
@@ -58,17 +54,13 @@ import org.springframework.stereotype.Component;
 public class TrackCoach implements Coach {
 
     public TrackCoach() {
-        System.out.println("No construtor: " + getClass().getSimpleName());
+        System.out.println("In constructor: " + getClass().getSimpleName());
     }
 
-    @Override
-    public String getDailyWorkout() {
-        return "Corra 5 km intensamente!";
-    }
 }
 ```
 
-### Exemplo com `@Lazy`
+### ✅ Injetando apenas o `CricketCoach`
 
 ```java
 @RestController
@@ -77,88 +69,95 @@ public class DemoController {
     private Coach myCoach;
 
     @Autowired
-    public DemoController(@Qualifier("cricketCoach") Coach myCoach) {
+    public DemoController(@Qualifier(value = "cricketCoach") Coach myCoach) {
         this.myCoach = myCoach;
     }
 
-    // endpoint omitido
 }
 ```
 
-Como estamos injetando apenas o `CricketCoach`, o `TrackCoach` **não será criado**, pois está marcado como `@Lazy`.
+- Nesse exemplo, o `TrackCoach` **não será inicializado**, pois não está sendo injetado.
+  
+**Saída esperada:**
 
-### Resultado ao iniciar a aplicação:
-
-```text
-No construtor: BaseballCoach
-No construtor: CricketCoach
-No construtor: TennisCoach
+```
+In constructor: BaseballCoach  
+In constructor: CricketCoach  
+In constructor: TennisCoach  
 ```
 
-> O `TrackCoach` não aparece porque não foi utilizado — o Spring ignorou sua criação por ele ser "preguiçoso".
+---
 
-### E se eu quiser aplicar Lazy a todos os beans?
+### 🧩 E os outros beans?
 
-Se quiser que **todos os beans** da aplicação só sejam criados quando forem realmente necessários, você pode ativar a configuração global no `application.properties`:
+- Se quiser aplicar Lazy Initialization a **outros beans**, será necessário adicionar `@Lazy` em cada classe.
+- Isso pode se tornar **trabalhoso** em aplicações grandes.
+
+### 🌐 Configuração Global com `application.properties`
+
+Para ativar Lazy Initialization para **todos os beans**, use:
 
 ```properties
 spring.main.lazy-initialization=true
 ```
 
-- Com isso, **nenhum bean será criado na inicialização** — nem mesmo o `DemoController`.
-- Eles só serão criados **quando uma requisição ou uso exigir isso**.
+- Agora, **nenhum bean será criado** até que seja realmente necessário.
+- Até mesmo o `DemoController` só será criado quando sua rota for acessada.
 
-### Diagnóstico com `println` em `DemoController`
+### 🖨 Adicionando `println` no `DemoController`
 
 ```java
+@Component
+public class CricketCoach implements Coach {
+
+    public CricketCoach() {
+        System.out.println("In constructor: " + getClass().getSimpleName());
+    }
+
+}
+
 @RestController
 public class DemoController {
 
     private Coach myCoach;
 
-    @Autowired
-    public DemoController(@Qualifier("cricketCoach") Coach myCoach) {
-        System.out.println("No construtor: " + getClass().getSimpleName());
+    @Autowired    
+    public DemoController(@Qualifier(value = "cricketCoach") Coach myCoach) {
+        System.out.println("In constructor: " + getClass().getSimpleName());
         this.myCoach = myCoach;
     }
 }
 ```
 
-### Fluxo da criação com Lazy Global
+---
 
-1. A aplicação inicia — nenhum bean é criado ainda.
-2. O usuário acessa `/dailyworkout`.
-3. O Spring percebe que precisa do `DemoController`.
-4. Para criar o `DemoController`, ele precisa do `CricketCoach`.
-5. Então:
-   - Primeiro cria o `CricketCoach`.
-   - Depois cria o `DemoController`.
+### 🔁 Como funciona o carregamento?
 
-```text
-No construtor: CricketCoach
-No construtor: DemoController
+1. O usuário acessa o endpoint REST `/dailywork`.
+2. O Spring identifica que precisa do `DemoController`.
+3. Para criar o `DemoController`, ele precisa do `CricketCoach`.
+4. Então o Spring cria primeiro o `CricketCoach`, depois o `DemoController`.
+
+**Saída esperada:**
+
+```
+In constructor: CricketCoach  
+In constructor: DemoController  
 ```
 
-### Vantagens e Desvantagens da Lazy Initialization
+### ⚖️ Vantagens e Desvantagens
 
-#### ✅ Vantagens:
+**✅ Vantagens**
+- Cria os objetos **somente quando são usados**.
+- Pode melhorar o **tempo de inicialização da aplicação**, especialmente se ela tiver muitos beans.
 
-- Os objetos só são criados **quando realmente forem usados**.
-- Pode **melhorar o tempo de inicialização da aplicação**, principalmente em projetos grandes.
+**⚠️ Desvantagens**
+- Beans como `@RestController` **não serão criados até serem chamados pela primeira vez**.
+- Problemas de configuração só serão detectados **no momento da criação**, e não na inicialização.
+- É preciso garantir que o sistema tenha **memória suficiente** para os beans quando forem carregados.
 
-#### ⚠️ Desvantagens:
+### 🧠 Dica final
 
-- Beans web (como `@RestController`) só serão criados após a primeira requisição.
-- Problemas de configuração (erros) podem aparecer **tarde demais**, só em tempo de execução.
-- Você precisa garantir que o ambiente tenha memória suficiente para carregar os beans quando forem criados.
-
-### Dicas Finais
-
-- Lazy Initialization **vem desativada por padrão**.
-- Antes de ativar, **analise se realmente trará benefícios para sua aplicação**.
-- **Evite otimizações prematuras** — nem sempre vale a pena complicar algo para ganhar alguns milissegundos.
-
-## 50. Lazy Initialization - Coding - Part 1
-
-
-## 51. Lazy Initialization - Coding - Part 2
+- Lazy Initialization está **desativado por padrão**.
+- Antes de ativá-lo, **teste e analise sua aplicação**.
+- Evite a **otimização prematura** — só use se realmente trouxer benefícios.
